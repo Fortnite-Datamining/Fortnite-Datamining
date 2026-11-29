@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-11-29
+- **02:32** Item Shop, News, Epic Content Pages - +55 new (Titanium Baseball Bat, Flurry Flutters, Air Jordan 11 'Black/Gym Red', Air Jordan 3 'Black Cement-Gray', Catrin Glitch, +50 more) - -65 removed
+
 ## 2026-11-28
 - **21:29** Cars, Item Shop, News, Epic Content Pages - +1 new (Chapter End Event on Saturday, 12/5) - -1 removed
 - **13:50** BR Cosmetics, Cars, LEGO Cosmetics, Jam Tracks, Item Shop, AES Keys - +6 new (Solid Gold Roasted Meat, Solid Gold Captain X, Jones and the Straw Hats, Blank, JIDO_Character_JuniperBurlapGold, +1 more)
