@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-11-29
+- **11:25** News - +1 new (Multi-Punches Flex) - -1 removed
 - **02:32** Item Shop, News, Epic Content Pages - +55 new (Titanium Baseball Bat, Flurry Flutters, Air Jordan 11 'Black/Gym Red', Air Jordan 3 'Black Cement-Gray', Catrin Glitch, +50 more) - -65 removed
 
 ## 2026-11-28
