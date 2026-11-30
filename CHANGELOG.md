@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-11-30
+- **23:56** Jam Tracks, Item Shop, News, Epic Content Pages - +1 new (A New Era Begins) - -1 removed
 - **01:31** Item Shop, Epic Content Pages - +89 new (Rosalind's Rose Bag, Bedtime Brawl, Oathbound, King's Piece, Sgt. Snooze, +84 more) - -126 removed
 
 ## 2026-11-29
