@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-03
+- **15:34** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +44 new (REDRED, Sprinkler, Dynamo Dancer, Double Agent Ooze Unit, Driver, +39 more) - -93 removed
+
 ## 2026-12-02
 - **12:34** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +46 new (The Shadow of Ariella, PAC-MAN, Portable Playmaker, Eh Crown, PAC-MAN, +41 more) - -43 removed
 
