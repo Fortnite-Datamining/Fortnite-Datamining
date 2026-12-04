@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-04
+- **08:50** Item Shop, Epic Content Pages - +44 new (The Mandalorian (Pen & Ink), Marshall Never More, Sleetskull, Rap Monster, Beskar Spear, +39 more) - -50 removed
+
 ## 2026-12-03
 - **15:34** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +44 new (REDRED, Sprinkler, Dynamo Dancer, Double Agent Ooze Unit, Driver, +39 more) - -93 removed
 
