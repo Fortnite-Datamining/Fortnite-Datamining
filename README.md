@@ -29,7 +29,7 @@ Current build: `++Fortnite+Release-43.11-CL-60803671`
 | Instruments | 324 |
 | LEGO Cosmetics | 2,537 |
 | LEGO Kits | 469 |
-| Jam Tracks | 770 |
+| Jam Tracks | 777 |
 | Beans | 1,748 |
 | Banners | 1,027 |
 | Playlists | 876 |

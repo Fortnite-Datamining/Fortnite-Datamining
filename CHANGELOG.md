@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-05
+- **23:45** Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +11 new (Welcome to Barrier Bay, Rowdy, The Wardens, Dance of the Sugarplum Fairy, Whisper My Name, +6 more) - -4 removed
 - **17:42** Item Shop, News, Playlists, AES Keys, Epic Content Pages - +3 new (Golden Community Day - Live Now, Final Treasure Hours at 11:20 AM ET, [PH] HypeWhale) - -2 removed
 - **08:44** News - +1 new (A$AP Rocky Outfits) - -1 removed
 - **00:33** Item Shop, Epic Content Pages - +47 new (Nike Air Force 1 '07 'Dirty Triple White', Pick Axis, Arctic Intel, There She Goes, Icy Oath, +42 more) - -50 removed
