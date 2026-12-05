@@ -1885,9 +1885,22 @@
     "_templateName": "FortniteGameMOTD",
     "_title": "emergencynoticev2",
     "emergencynotices": {
-      "_type": "Emergency Notices"
+      "_type": "Emergency Notices",
+      "emergencynotices": [
+        {
+          "_type": "CommonUI Emergency Notice Base",
+          "body": "This experience will be temporarily unavailable starting at 1:20 PM ET, leading up to the event.",
+          "hidden": false,
+          "playlists": [
+            "experience_reload",
+            "experience_blitz",
+            "campaign"
+          ],
+          "title": "Out of Time Event Soon"
+        }
+      ]
     },
-    "lastModified": "2026-11-24T09:36:06.925Z"
+    "lastModified": "2026-12-05T16:55:57.433Z"
   },
   "eventscreens": {
     "_activeDate": "2024-04-12T12:20:00.000Z",
@@ -2175,7 +2188,7 @@
     },
     "lastModified": "2018-11-07T06:37:42.201Z"
   },
-  "lastModified": "2026-12-04T23:01:39.546Z",
+  "lastModified": "2026-12-05T16:55:57.433Z",
   "leaderboardinformation": {
     "_activeDate": "2025-10-12T06:01:00.000Z",
     "_locale": "en-US",
@@ -57234,6 +57247,12 @@
       "seasons": [
         {
           "_type": "Season Display Info",
+          "season_display_id": "br-combined/zb_43",
+          "season_lobbybackground_url": "https://cdn3.unrealengine.com/wf2026-lobby-wip-12-3b-3840x1920-8d9e3f3f2756.jpg",
+          "season_tile_url": "https://cdn2.unrealengine.com/links-admin-FNBR_43-00_MSEE_BP_BR_DiscoverTile_480x270-ecef6077.jpg"
+        },
+        {
+          "_type": "Season Display Info",
           "season_display_id": "br-combined_44",
           "season_lobbybackground_url": "https://cdn2.unrealengine.com/t-background-darkblue-2048x1024-4b5228ccabe2.png",
           "season_tile_url": "https://cdn2.unrealengine.com/br44-480x270-aab347f530aa.png"
@@ -57282,12 +57301,6 @@
           "_type": "Season Display Info",
           "season_display_id": "figment-build_NewRow",
           "season_lobbybackground_url": "https://cdn2.unrealengine.com/links-admin-OGS9_Lobby-5ea1643d.jpg"
-        },
-        {
-          "_type": "Season Display Info",
-          "season_display_id": "br-combined/zb_43",
-          "season_lobbybackground_url": "https://cdn2.unrealengine.com/mkart-ch7ms1-lobby-bg-lighting-v10-1-2026-10-22-conclusion-nofx-1-resized-3840x2022-14bce37f0988.jpg",
-          "season_tile_url": "https://cdn2.unrealengine.com/links-admin-FNBR_43-00_MSEE_BP_BR_DiscoverTile_480x270-ecef6077.jpg"
         }
       ]
     }

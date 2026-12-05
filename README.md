@@ -32,7 +32,7 @@ Current build: `++Fortnite+Release-43.11-CL-60803671`
 | Jam Tracks | 770 |
 | Beans | 1,748 |
 | Banners | 1,027 |
-| Playlists | 875 |
+| Playlists | 876 |
 <!-- stats:end -->
 
 ## Tracked Data
