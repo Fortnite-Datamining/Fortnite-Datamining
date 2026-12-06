@@ -33,6 +33,23 @@
       "vehicleId": "VCID_BodyAkumaT1"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "CarBody_AA",
+      "name": "Ace",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_AA"
+    },
+    {
       "added": "2025-07-01T15:37:27Z",
       "description": "Pure horsepower.",
       "id": "CarBody_Alokin",
@@ -306,27 +323,6 @@
       "vehicleId": "VCID_Body_Brick"
     },
     {
-      "added": "2026-11-01T23:10:43Z",
-      "description": "null",
-      "id": "CarBody_Brigand",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_brigand/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_brigand/small.png"
-      },
-      "name": "Brigand",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Body",
-        "displayValue": "Body",
-        "value": "body"
-      },
-      "vehicleId": "VCID_Body_Brigand"
-    },
-    {
       "added": "2024-10-15T12:11:52Z",
       "description": "Race inspired F1 icon.",
       "id": "CarBody_Bullet",
@@ -372,6 +368,14 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -393,6 +397,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Porsche",
+        "colors": [
+          "c2cdd6ff",
+          "a2acb4ff",
+          "ebd698ff",
+          "222626ff"
+        ],
+        "value": "PORSCHE SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -413,6 +427,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Porsche",
+        "colors": [
+          "c2cdd6ff",
+          "a2acb4ff",
+          "ebd698ff",
+          "222626ff"
+        ],
+        "value": "PORSCHE SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -441,6 +465,27 @@
         "value": "body"
       },
       "vehicleId": "VCID_Body_Carrot"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Designed for victory.",
+      "id": "CarBody_CatnapAlto",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_catnapalto/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_catnapalto/small.png"
+      },
+      "name": "Ford Focus RS",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_CatnapAlto"
     },
     {
       "added": "2026-02-13T14:00:19Z",
@@ -550,6 +595,14 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -1128,6 +1181,27 @@
       "vehicleId": "VCID_Body_Gilliam"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "CarBody_Grain",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_grain/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_grain/small.png"
+      },
+      "name": "Fennec",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_Grain"
+    },
+    {
       "added": "2025-12-18T10:36:36Z",
       "description": "null",
       "id": "CarBody_GreaseClip",
@@ -1203,6 +1277,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -2034,6 +2119,16 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2267,6 +2362,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2360,12 +2466,12 @@
       "vehicleId": "VCID_Body_Ruckus"
     },
     {
-      "added": "2026-06-15T18:22:53Z",
+      "added": "2026-12-06T05:16:59Z",
       "description": "Trophy truckin'.",
-      "id": "CarBody_RyzaRev",
+      "id": "CarBody_RyzaRevT1",
       "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarev/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarev/small.png"
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarevt1/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarevt1/small.png"
       },
       "name": "Ryza Trophy",
       "rarity": {
@@ -2379,6 +2485,27 @@
         "value": "body"
       },
       "vehicleId": "VCID_Body_RyzaRevT1"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Rare speed.",
+      "id": "CarBody_RyzaRevT2",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarevt2/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_ryzarevt2/small.png"
+      },
+      "name": "Ryza T60",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_RyzaRevT2"
     },
     {
       "added": "2026-09-25T17:16:57Z",
@@ -2447,6 +2574,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2488,7 +2622,7 @@
     },
     {
       "added": "2026-10-26T15:00:36Z",
-      "description": "Exhilarating  performance.",
+      "description": "Exhilarating performance.",
       "id": "CarBody_ScarA",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_scara/large.png",
@@ -2563,6 +2697,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2583,6 +2728,17 @@
         "backendValue": "EFortRarity::Epic",
         "displayValue": "Epic",
         "value": "epic"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3050,6 +3206,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -3101,6 +3268,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3175,6 +3349,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3258,12 +3439,12 @@
       "vehicleId": "VCID_Body_Wurst"
     },
     {
-      "added": "2024-12-01T03:57:20Z",
+      "added": "2026-12-06T05:16:59Z",
       "description": "Master the art of velocity.",
-      "id": "CarBody_Zaku",
+      "id": "CarBody_ZakuT1",
       "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_zaku/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_zaku/small.png"
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_zakut1/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_zakut1/small.png"
       },
       "name": "Shokunin",
       "rarity": {
@@ -3277,6 +3458,27 @@
         "value": "body"
       },
       "vehicleId": "VCID_Body_ZakuT1"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Master the art of velocity.",
+      "id": "CarBody_ZakuT2",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_zakut2/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_zakut2/small.png"
+      },
+      "name": "Shokunin GXT",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_ZakuT2"
     },
     {
       "added": "2026-04-30T09:17:44Z",
@@ -5925,6 +6127,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -5945,6 +6155,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -5967,6 +6185,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -5987,6 +6213,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -6040,6 +6274,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -6145,6 +6387,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Porsche",
+        "colors": [
+          "c2cdd6ff",
+          "a2acb4ff",
+          "ebd698ff",
+          "222626ff"
+        ],
+        "value": "PORSCHE SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -6292,6 +6544,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Porsche",
+        "colors": [
+          "c2cdd6ff",
+          "a2acb4ff",
+          "ebd698ff",
+          "222626ff"
+        ],
+        "value": "PORSCHE SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -6467,6 +6729,48 @@
         "value": "skin"
       },
       "vehicleId": "VCID_Skin_Carrot_Tape"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Blank",
+      "id": "CarSkin_CatnapAltoWisdomFinished01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltowisdomfinished01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltowisdomfinished01/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_CatnapAltoWisdomFinished01"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Blank",
+      "id": "CarSkin_CatnapAltoWisdomFinished02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltowisdomfinished02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltowisdomfinished02/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_CatnapAltoWisdomFinished02"
     },
     {
       "added": "2026-02-13T14:00:19Z",
@@ -7138,6 +7442,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7158,6 +7470,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -7180,6 +7500,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7200,6 +7528,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -7222,6 +7558,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7243,6 +7587,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7263,6 +7615,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -10422,6 +10782,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -10442,6 +10813,17 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -10464,6 +10846,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -10484,6 +10877,17 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -12931,7 +13335,7 @@
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_maplelivery01/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_maplelivery01/small.png"
       },
-      "name": "Tour Vehicle",
+      "name": "Tour Vehicle ",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -12943,6 +13347,48 @@
         "value": "skin"
       },
       "vehicleId": "VCID_CarSkin_MapleLivery01"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Custom decal.",
+      "id": "CarSkin_Marauderomens",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_marauderomens/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_marauderomens/small.png"
+      },
+      "name": "Martian Wind",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_Marauderomens"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Custom decal.",
+      "id": "CarSkin_MarauderTsunami",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_maraudertsunami/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_maraudertsunami/small.png"
+      },
+      "name": "Anthrophobe",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_MarauderTsunami"
     },
     {
       "added": "2025-04-08T08:40:26Z",
@@ -16206,6 +16652,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -18082,6 +18538,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -18292,6 +18755,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -18312,6 +18785,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -18334,6 +18817,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -18354,6 +18847,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -19985,6 +20488,17 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -20005,6 +20519,17 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -20027,6 +20552,17 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -20047,6 +20583,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -20069,6 +20613,14 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -20089,6 +20641,14 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -21021,6 +21581,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -21041,6 +21608,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -21063,6 +21637,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -21083,6 +21664,17 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_RoutineBarley",
+        "colors": [
+          "dbcb72ff",
+          "a71e2fff",
+          "e13645ff",
+          "a82f32ff",
+          "e6bd51ff"
+        ],
+        "value": "ONE PIECE SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -21105,6 +21697,17 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_RoutineBarley",
+        "colors": [
+          "dbcb72ff",
+          "a71e2fff",
+          "e13645ff",
+          "a82f32ff",
+          "e6bd51ff"
+        ],
+        "value": "ONE PIECE SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -21125,6 +21728,17 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_RoutineBarley",
+        "colors": [
+          "dbcb72ff",
+          "a71e2fff",
+          "e13645ff",
+          "a82f32ff",
+          "e6bd51ff"
+        ],
+        "value": "ONE PIECE SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -21333,7 +21947,7 @@
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_scara05/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_scara05/small.png"
       },
-      "name": "NASCAR Next Gen Ford Mustang",
+      "name": "NASCAR Next Gen Ford Mustang ",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -21717,6 +22331,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -21758,6 +22383,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -21864,6 +22500,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -21905,6 +22552,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -24765,6 +25423,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -24785,6 +25454,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -25025,6 +25705,13 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -25045,6 +25732,13 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -25067,6 +25761,13 @@
         "displayValue": "Common",
         "value": "common"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -25087,6 +25788,13 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
+      },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -25374,6 +26082,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -25395,6 +26110,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -25415,6 +26137,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -25859,13 +26588,13 @@
     },
     {
       "added": "2026-11-22T13:30:46Z",
-      "description": "Lamborghini Urus SE custom decal.",
+      "description": "Blank",
       "id": "CarSkin_WurstTreasureHunt01",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_wursttreasurehunt01/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_wursttreasurehunt01/small.png"
       },
-      "name": "Golden Llama Crew",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
@@ -27097,6 +27826,40 @@
       "vehicleId": "VCID_Body_Squash"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Boost_RedEnvelope",
+      "name": "Red Envelopes",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Boost",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Boost_RedEnvelope"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_2D_Smoke",
+      "name": "Anispray",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_2D_Smoke"
+    },
+    {
       "added": "2026-03-19T06:29:28Z",
       "description": "Xeno Go.",
       "id": "ID_Booster_AlienLiquidPSP",
@@ -27433,6 +28196,23 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_CelestialSpark"
+    },
+    {
+      "added": "2026-06-06T03:03:15Z",
+      "description": "null",
+      "id": "ID_Booster_CherryBlossom",
+      "name": "Cherry Blossom",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_CherryBlossom"
     },
     {
       "added": "2026-09-25T17:16:57Z",
@@ -28102,6 +28882,23 @@
       "vehicleId": "VCID_Booster_Fallingstar"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_FiberTier1",
+      "name": "Fiber Optic I",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_FiberTier1"
+    },
+    {
       "added": "2024-05-24T08:10:18Z",
       "description": "Boosted to infinity.",
       "id": "ID_Booster_Firelines",
@@ -28342,6 +29139,23 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_GoldenOutline"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Gpp",
+      "name": "Proton Pack",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Gpp"
     },
     {
       "added": "2025-02-22T00:00:00Z",
@@ -28870,6 +29684,14 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Booster",
         "displayValue": "Turbo",
@@ -29044,6 +29866,23 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_Modish"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Monsoon",
+      "name": "Monsoon",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Boost",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Monsoon"
     },
     {
       "added": "2025-08-27T16:19:03Z",
@@ -29277,23 +30116,6 @@
       "vehicleId": "VCID_Booster_Octo"
     },
     {
-      "added": "2024-10-01T08:25:18Z",
-      "description": "null",
-      "id": "ID_Booster_OogiesWorms",
-      "name": "Oogie´s Worms",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Booster",
-        "displayValue": "Turbo",
-        "value": "booster"
-      },
-      "vehicleId": "VCID_Booster_OogiesWorms"
-    },
-    {
       "added": "2026-09-17T16:17:14Z",
       "description": "The most magical.",
       "id": "ID_Booster_OpticOrangeLTE01",
@@ -29306,6 +30128,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Booster",
@@ -29378,6 +30210,40 @@
       "vehicleId": "VCID_Booster_ParalyzingFear"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Missing Booster Description",
+      "id": "ID_Booster_Partyhorn",
+      "name": "Party Horn",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Partyhorn"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_PhotonPsplus",
+      "name": "Hypernova G1",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_PhotonPsplus"
+    },
+    {
       "added": "2024-09-17T08:30:11Z",
       "description": "Light up the competition.",
       "id": "ID_Booster_Plasma",
@@ -29439,6 +30305,23 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_PlasmaEnergyBW"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Plumgold",
+      "name": "Golden Cosmos",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Plumgold"
     },
     {
       "added": "2024-10-12T06:21:19Z",
@@ -30197,6 +31080,23 @@
       "vehicleId": "VCID_Booster_SkullChromatic"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Slime",
+      "name": "Slime",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Slime"
+    },
+    {
       "added": "2025-08-07T08:15:39Z",
       "description": "Ready, aim... slime.",
       "id": "ID_Booster_Slimefire",
@@ -30660,6 +31560,23 @@
       "vehicleId": "VCID_Booster_TechRay"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Template",
+      "name": "TBD",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Template"
+    },
+    {
       "added": "2026-09-17T16:17:14Z",
       "description": "You are the shadows.",
       "id": "ID_Booster_Tomb",
@@ -30672,6 +31589,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Booster",
@@ -30778,12 +31706,36 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Booster",
         "displayValue": "Turbo",
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_UmbraGenesisLTE01"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "null",
+      "id": "ID_Booster_Vaporwave",
+      "name": "Vaporwave",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Template"
     },
     {
       "added": "2025-09-10T08:17:24Z",
@@ -32045,6 +32997,14 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_DriftTrail",
         "displayValue": "Trail",
@@ -32338,6 +33298,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_DriftTrail",
@@ -33075,6 +34045,17 @@
         "displayValue": "Rare",
         "value": "rare"
       },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_DriftTrail",
         "displayValue": "Trail",
@@ -33221,6 +34202,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_DriftTrail",
@@ -35258,6 +36246,14 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Cadillac",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "CADILLAC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -35327,6 +36323,27 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_CarCar"
+    },
+    {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Ford Focus RS",
+      "id": "Wheel_CatnapAlto01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_catnapalto01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_catnapalto01/small.png"
+      },
+      "name": "CatnapAlto01",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_CatnapAlto01"
     },
     {
       "added": "2025-08-07T08:15:39Z",
@@ -35562,6 +36579,14 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Volkswagen",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
@@ -37662,6 +38687,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_AstonMartin",
+        "colors": [
+          "ffffffff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff",
+          "00ae9fff"
+        ],
+        "value": "ASTON MARTIN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -38363,6 +39399,14 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_BlackClover",
+        "colors": [
+          "d02928ff",
+          "191919ff"
+        ],
+        "value": "BLACK CLOVER SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -38527,7 +39571,7 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "The red stripe stops the triceratops from charging.",
+      "description": "The red stripe stops the triceratops from charging. ",
       "id": "Wheel_Maple",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_maple/large.png",
@@ -38548,7 +39592,7 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "Enjoy your tour!",
+      "description": " Enjoy your tour!",
       "id": "Wheel_MapleB",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_mapleb/large.png",
@@ -39025,6 +40069,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -39046,6 +40100,16 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -39066,6 +40130,16 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GamingLegends",
+        "colors": [
+          "e7f4ffff",
+          "c2cdd6ff",
+          "a2acb4ff",
+          "222626ff"
+        ],
+        "value": "GAMING LEGENDS SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
@@ -39664,6 +40738,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -39684,6 +40769,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
@@ -42599,6 +43695,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -42694,6 +43797,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -42714,6 +43828,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Nissan",
+        "colors": [
+          "d7dcedff",
+          "c2c7d6ff",
+          "a2a6b4ff",
+          "0d4994ff",
+          "00264fff"
+        ],
+        "value": "NISSAN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
@@ -44001,6 +45126,27 @@
       "vehicleId": "VCID_Wheel_SunsetEffigyLTE01"
     },
     {
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Custom Wheel.",
+      "id": "Wheel_Swirl",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_swirl/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_swirl/small.png"
+      },
+      "name": "Elemental",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Swirl"
+    },
+    {
       "added": "2025-01-31T14:24:26Z",
       "description": "Own the surface streets.",
       "id": "Wheel_Swish",
@@ -44222,6 +45368,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_DC",
+        "colors": [
+          "ffffffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff",
+          "0069ffff"
+        ],
+        "value": "DC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -44358,6 +45515,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -44378,6 +45542,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Mercedes",
+        "colors": [
+          "c8c8c8ff"
+        ],
+        "value": "MERCEDES-BENZ SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
@@ -44495,6 +45666,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -44516,6 +45694,13 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",
         "displayValue": "Wheel",
@@ -44536,6 +45721,13 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_Persona5",
+        "colors": [
+          "d9d921ff"
+        ],
+        "value": "PERSONA 5 SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Wheel",

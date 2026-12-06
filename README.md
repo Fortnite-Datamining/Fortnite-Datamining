@@ -20,19 +20,19 @@ A [GitHub Actions workflow](.github/workflows/fetch.yml) runs every 30 minutes t
 ## Current Stats
 
 <!-- stats:start -->
-Current build: `++Fortnite+Release-43.11-CL-60803671`
+Current build: `++Fortnite+Release-44.00-CL-61084164`
 
 | Category | Items |
 |----------|-------|
-| BR Cosmetics | 16,897 |
-| Cars | 1,868 |
-| Instruments | 324 |
-| LEGO Cosmetics | 2,537 |
-| LEGO Kits | 469 |
+| BR Cosmetics | 17,044 |
+| Cars | 1,889 |
+| Instruments | 325 |
+| LEGO Cosmetics | 2,551 |
+| LEGO Kits | 497 |
 | Jam Tracks | 777 |
 | Beans | 1,748 |
-| Banners | 1,027 |
-| Playlists | 876 |
+| Banners | 1,037 |
+| Playlists | 906 |
 <!-- stats:end -->
 
 ## Tracked Data

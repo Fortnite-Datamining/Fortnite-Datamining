@@ -702,7 +702,7 @@
       "maxSquadSize": 2,
       "maxSquads": 1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/DefaultBots/Playlist_Bots_DefaultDuo",
@@ -758,7 +758,7 @@
       "maxSquadSize": 1,
       "maxSquads": 1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/DefaultBots/Playlist_Bots_DefaultSolo",
@@ -786,7 +786,7 @@
       "maxSquadSize": 4,
       "maxSquads": 1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/DefaultBots/Playlist_Bots_DefaultSquad",
@@ -1046,7 +1046,7 @@
       "maxSquadSize": 2,
       "maxSquads": 1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Zero Build - Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/BotPlaylists/Playlist_Bots_NoBuildBR_Duo",
@@ -1108,7 +1108,7 @@
       "maxSquadSize": 1,
       "maxSquads": 1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Zero Build - Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/BotPlaylists/Playlist_Bots_NoBuildBR_Solo",
@@ -1139,7 +1139,7 @@
       "maxSquadSize": 4,
       "maxSquads": 1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 1,
       "name": "Zero Build - Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/BotPlaylists/Playlist_Bots_NoBuildBR_Squad",
@@ -1170,7 +1170,7 @@
       "maxSquadSize": 3,
       "maxSquads": 1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": 1,
       "name": "Zero Build - Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/BotPlaylists/Playlist_Bots_NoBuildBR_Trio",
@@ -1198,7 +1198,7 @@
       "maxSquadSize": 3,
       "maxSquads": 1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": 1,
       "name": "Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Trios/Playlist_Bots_Trios",
@@ -1227,6 +1227,292 @@
       "name": "Metal Moshpit",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/MoonJade/Playlist_BR_Lite",
       "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrightCalm",
+        "Plugin.Playlist.Exclude.YokeHopUnkind"
+      ],
+      "id": "Playlist_BrightCalm_Solo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrightCalm/Content/Playlists/Playlist_BrightCalm_Solo",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrightCalm",
+        "Plugin.Playlist.Exclude.YokeHopUnkind"
+      ],
+      "id": "Playlist_BrightCalm_Squad",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrightCalm/Content/Playlists/Playlist_BrightCalm_Squad",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Pair up with a buddy and take everyone else down.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Duo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 2,
+      "maxSquads": -1,
+      "maxTeamSize": 2,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Duos",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "gameType": "EFortGameType::ZeroBuild",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Duo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Duo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet_NoBuild_Duo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 2,
+      "maxSquads": -1,
+      "maxTeamSize": 2,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Zero Build - Duos",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet_NoBuild_Duo",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::ZeroBuild",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet_NoBuild_Solo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet_NoBuild_Solo",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::ZeroBuild",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet_NoBuild_Squad",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet_NoBuild_Squad",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet_Solo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet_Solo",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquet_Squad",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquet_Squad",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Players start with a full kit of up coming Prototype items in a Team Rumble match",
+      "gameType": "EFortGameType::BRLTM",
+      "gameplayTags": [
+        "Athena.Playlist.IsALargeTeamMode",
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.ItemsTest",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.BrotherBouquet",
+        "Athena.Playlist.Core",
+        "Behavior.Playlist.FirstPersonCamera"
+      ],
+      "id": "Playlist_BrotherBouquetItemTest",
+      "isDefault": false,
+      "isLargeTeamGame": true,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 40,
+      "maxSquadSize": 2,
+      "maxSquads": -1,
+      "maxTeamSize": 2,
+      "maxTeams": 40,
+      "minPlayers": 24,
+      "name": "Prototype Testing",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Playlist_BrotherBouquetItemTest",
+      "ratingType": "largeTeam",
+      "subName": "Duo"
     },
     {
       "accumulateToProfileStats": false,
@@ -1532,11 +1818,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 2,
       "maxSquads": -1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Playlist_DefaultDuo",
@@ -1564,7 +1850,7 @@
       "maxTeams": 100,
       "minPlayers": -1,
       "name": "Solo",
-      "path": "FortniteGame/Content/Athena/Playlists/Playlist_DefaultPIE",
+      "path": "FortniteGame/Plugins/GameFeatures/Game_Gameplay/Content/Athena/Playlists/Playlist_DefaultPIE",
       "ratingType": "fun"
     },
     {
@@ -1619,11 +1905,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 1,
       "maxSquads": -1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Playlist_DefaultSolo",
@@ -1681,11 +1967,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 4,
       "maxSquads": -1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Playlist_DefaultSquad",
@@ -6288,7 +6574,7 @@
       "maxTeams": 10,
       "minPlayers": 1,
       "name": "PerfTest Empty",
-      "path": "FortniteGame/Content/Athena/Playlists/PerfTest/Playlist_EmptyPerf"
+      "path": "FortniteGame/Plugins/GameFeatures/Game_Gameplay/Content/Athena/Playlists/PerfTest/Playlist_EmptyPerf"
     },
     {
       "accumulateToProfileStats": false,
@@ -6322,35 +6608,6 @@
       "minPlayers": 1,
       "name": "[PH] Event Sandbox",
       "path": "FortniteGame/Plugins/GameFeatures/SpecialEvent/PreEventSandbox/Content/Playlist/Playlist_EventSandbox"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2025-11-20T17:18:55Z",
-      "description": "Testing An Event",
-      "gameType": "EFortGameType::BRLTM",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Default",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.Solo",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Quests.NoBuild.Exclude",
-        "Behavior.Playlist.UseTimeSlicedWorldReady",
-        "Product.EventTest"
-      ],
-      "id": "Playlist_EventTest",
-      "isDefault": false,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 24,
-      "maxSquadSize": 4,
-      "maxSquads": -1,
-      "maxTeamSize": 24,
-      "maxTeams": 1,
-      "minPlayers": 1,
-      "name": "Event Test",
-      "path": "FortniteGame/Plugins/GameFeatures/SpecialEvent/EventTest/Content/Playlist/Playlist_EventTest"
     },
     {
       "accumulateToProfileStats": false,
@@ -7635,40 +7892,6 @@
     },
     {
       "accumulateToProfileStats": false,
-      "added": "2026-10-01T17:02:01Z",
-      "description": "Testing mode no build",
-      "gameType": "EFortGameType::ForbiddenFruit",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Core",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Playlist.NoBuildingMaterials",
-        "Plugin.Playlist.ForbiddenFruit",
-        "Product.ForbiddenFruit.NoBuild",
-        "Athena.Playlist.ForbiddenFruit.BlastBerryOld",
-        "Athena.Playlist.Solo",
-        "Athena.Playlist.ForbiddenFruit.NoBuildSolo",
-        "Athena.Playlist.ForbiddenFruit.BRLoot",
-        "LoadingScreen.IsForPreview",
-        "Athena.Playlist.TrapsInNoBuild"
-      ],
-      "id": "Playlist_ForbiddenFruitNoBuildBRSolo_FastLanding",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 32,
-      "maxSquadSize": 1,
-      "maxSquads": -1,
-      "maxTeamSize": 1,
-      "maxTeams": 36,
-      "minPlayers": -1,
-      "name": "Blitz Royale - Solo",
-      "path": "FortniteGame/Plugins/GameFeatures/ForbiddenFruitPlaylists/Content/Playlists/Playlist_ForbiddenFruitNoBuildBRSolo_FastLanding",
-      "ratingType": "nobuild"
-    },
-    {
-      "accumulateToProfileStats": false,
       "added": "2025-06-18T09:05:39Z",
       "description": "Testing mode no build",
       "gameType": "EFortGameType::ForbiddenFruit",
@@ -7938,70 +8161,6 @@
       "name": "Blitz Royale - Six Stack (Pure Chaos)",
       "path": "FortniteGame/Plugins/GameFeatures/ForbiddenFruitPlaylists/Content/Playlists/Playlist_ForbiddenFruitOldNoBuildBRStackPC",
       "ratingType": "nobuild"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2025-11-29T20:57:03Z",
-      "description": "Group up and outlast all of the other squads gunning for victory.",
-      "gameType": "EFortGameType::BR",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Default",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.Squad",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Quests.NoBuild.Exclude",
-        "Behavior.Playlist.UseTimeSlicedWorldReady",
-        "Gameplay.Camera.FirstPersonHipFire",
-        "Athena.Playlist.Foxtrot"
-      ],
-      "id": "Playlist_FoxtrotSquad",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 100,
-      "maxSquadSize": 4,
-      "maxSquads": -1,
-      "maxTeamSize": 4,
-      "maxTeams": 100,
-      "minPlayers": -1,
-      "name": "Squads",
-      "path": "FortniteGame/Plugins/GameFeatures/Foxtrot/Content/Playlists/Playlist_FoxtrotSquad",
-      "ratingType": "fun"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2025-11-29T20:57:03Z",
-      "description": "Testing mode (alt) squads",
-      "gameType": "EFortGameType::BlastBerry",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.Squad",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Quests.NoBuild.Exclude",
-        "Gameplay.Camera.FirstPersonHipFire",
-        "Athena.Playlist.Foxtrot",
-        "Plugin.Playlist.BlastBerry",
-        "Athena.Playlist.BlastBerry.Squad",
-        "Product.BlastBerry.Build",
-        "Athena.Playlist.Sunflower"
-      ],
-      "id": "Playlist_FoxtrotSquad_Alt",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 40,
-      "maxSquadSize": 4,
-      "maxSquads": -1,
-      "maxTeamSize": 4,
-      "maxTeams": 40,
-      "minPlayers": -1,
-      "name": "Foxtrot Squads ALT",
-      "path": "FortniteGame/Plugins/GameFeatures/Foxtrot/Content/Playlists/Playlist_FoxtrotSquad_Alt",
-      "ratingType": "fun"
     },
     {
       "accumulateToProfileStats": false,
@@ -10761,11 +10920,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 2,
       "maxSquads": -1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 10,
       "name": "Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Habanero/Playlist_HabaneroDuo",
@@ -10792,11 +10951,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 1,
       "maxSquads": -1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 10,
       "name": "Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Habanero/Playlist_HabaneroSolo",
@@ -10822,11 +10981,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 4,
       "maxSquads": -1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Habanero/Playlist_HabaneroSquad",
@@ -10911,11 +11070,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 78,
+      "maxPlayers": 99,
       "maxSquadSize": 3,
       "maxSquads": -1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": 10,
       "name": "Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Habanero/Playlist_HabaneroTrio",
@@ -10951,34 +11110,6 @@
       "name": "Hoplite",
       "path": "FortniteGame/Plugins/GameFeatures/LACombatRecording/Content/Playlist_Hoplite",
       "ratingType": "nobuild"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2026-12-05T17:00:34Z",
-      "gameType": "EFortGameType::BRLTM",
-      "gameplayTags": [
-        "Athena.Playlist.BountiesOff",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.IsALargeTeamMode",
-        "SpecialEvent.HypeWhale",
-        "Athena.Playlist.SpecialEvent.HypeWhale",
-        "Companion.Playlist.DisableCompanions",
-        "Athena.Playlist.Default",
-        "Athena.MapDiscoverability.Disable"
-      ],
-      "id": "Playlist_HypeWhale",
-      "isDefault": false,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 24,
-      "maxSquadSize": 4,
-      "maxSquads": -1,
-      "maxTeamSize": 24,
-      "maxTeams": 1,
-      "minPlayers": 1,
-      "name": "[PH] HypeWhale",
-      "path": "FortniteGame/Plugins/GameFeatures/SpecialEvent/HypeWhalePre/Content/Playlist/Playlist_HypeWhale"
     },
     {
       "accumulateToProfileStats": false,
@@ -11268,60 +11399,6 @@
       "minPlayers": 1,
       "name": "Juno",
       "path": "FortniteGame/Plugins/GameFeatures/Juno/JunoGame/Content/Playlists/Playlist_Juno"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2025-02-21T12:16:21Z",
-      "description": "Pair up with a buddy and take everyone else down.",
-      "gameType": "EFortGameType::BR",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Default",
-        "Athena.Playlist.Core",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Quests.NoBuild.Exclude",
-        "Athena.Playlist.LightBunny.Duo"
-      ],
-      "id": "Playlist_LightBunny_Duo",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 50,
-      "maxSquadSize": 2,
-      "maxSquads": -1,
-      "maxTeamSize": 2,
-      "maxTeams": 100,
-      "minPlayers": -1,
-      "name": "Duos",
-      "path": "FortniteGame/Plugins/GameFeatures/LightBunny/Content/Playlists/Playlist_LightBunny_Duo",
-      "ratingType": "fun"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2025-02-21T12:16:21Z",
-      "gameType": "EFortGameType::BR",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.LightBunny.Solo",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.BlastBerry",
-        "Athena.Playlist.Default"
-      ],
-      "id": "Playlist_LightBunny_Solo",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 50,
-      "maxSquadSize": 1,
-      "maxSquads": -1,
-      "maxTeamSize": 1,
-      "maxTeams": 100,
-      "minPlayers": -1,
-      "name": "Mini BR",
-      "path": "FortniteGame/Plugins/GameFeatures/LightBunny/Content/Playlists/Playlist_LightBunny_Solo",
-      "ratingType": "fun"
     },
     {
       "accumulateToProfileStats": false,
@@ -11834,21 +11911,18 @@
     },
     {
       "accumulateToProfileStats": false,
-      "added": "2025-06-07T19:01:04Z",
-      "description": "Pair up with a buddy and take everyone else down.",
-      "gameType": "EFortGameType::BR",
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Playlist_ItemTest with DBNO on, for the movement PIE tests (Fort.MovementTests). The Zero Build version is Playlist_MovementTests_ZB.",
+      "gameType": "EFortGameType::BRLTM",
       "gameplayTags": [
+        "Athena.Playlist.IsALargeTeamMode",
         "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Default",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.Duo",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Quests.NoBuild.Exclude",
-        "Athena.Playlist.MiniBread.Duo"
+        "Athena.Playlist.ItemsTest",
+        "Athena.Playlist.Default"
       ],
-      "id": "Playlist_MiniBread",
-      "isDefault": true,
-      "isLargeTeamGame": false,
+      "id": "Playlist_MovementTests",
+      "isDefault": false,
+      "isLargeTeamGame": true,
       "isLimitedTimeMode": false,
       "isTournament": false,
       "maxPlayers": 40,
@@ -11856,10 +11930,41 @@
       "maxSquads": -1,
       "maxTeamSize": 2,
       "maxTeams": 40,
-      "minPlayers": -1,
-      "name": "Duos",
-      "path": "FortniteGame/Plugins/GameFeatures/MiniBread/Content/Playlists/Playlist_MiniBread",
-      "ratingType": "fun"
+      "minPlayers": 24,
+      "name": "Movement Tests (Build)",
+      "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/MovementTests/Playlist_MovementTests",
+      "ratingType": "largeTeam",
+      "subName": "Duo"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Playlist_ItemTest with Zero Build, glider redeploy and DBNO on (the No Build BR game data stacked on the item test game data), for the movement PIE tests (Fort.MovementTests). The Build version is Playlist_MovementTests.",
+      "gameType": "EFortGameType::BRLTM",
+      "gameplayTags": [
+        "Athena.Playlist.IsALargeTeamMode",
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.ItemsTest",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild"
+      ],
+      "id": "Playlist_MovementTests_ZB",
+      "isDefault": false,
+      "isLargeTeamGame": true,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 40,
+      "maxSquadSize": 2,
+      "maxSquads": -1,
+      "maxTeamSize": 2,
+      "maxTeams": 40,
+      "minPlayers": 24,
+      "name": "Movement Tests (Zero Build)",
+      "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/MovementTests/Playlist_MovementTests_ZB",
+      "ratingType": "largeTeam",
+      "subName": "Duo"
     },
     {
       "accumulateToProfileStats": false,
@@ -12127,46 +12232,14 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 2,
       "maxSquads": -1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Zero Build - Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/Playlist_NoBuildBR_Duo",
-      "ratingType": "nobuild"
-    },
-    {
-      "accumulateToProfileStats": false,
-      "added": "2026-10-01T17:02:01Z",
-      "description": "Go it alone in a battle to be the last one standing.",
-      "gameType": "EFortGameType::ZeroBuild",
-      "gameplayTags": [
-        "Athena.Playlist.DefaultXP",
-        "Athena.Playlist.Default",
-        "Athena.Playlist.Core",
-        "Athena.Playlist.Solo",
-        "Athena.Plugin.GameMod.Gasket",
-        "Athena.Playlist.NoBuildingMaterials",
-        "Athena.Playlist.NoBuildBR.Solo",
-        "Athena.Playlist.NoBuildBR.PluginLoot",
-        "Plugin.Playlist.ZeroBuild",
-        "Athena.Playlist.TrapsInNoBuild"
-      ],
-      "id": "Playlist_NoBuildBR_FastLanding",
-      "isDefault": true,
-      "isLargeTeamGame": false,
-      "isLimitedTimeMode": false,
-      "isTournament": false,
-      "maxPlayers": 100,
-      "maxSquadSize": 1,
-      "maxSquads": -1,
-      "maxTeamSize": 1,
-      "maxTeams": 100,
-      "minPlayers": -1,
-      "name": "Zero Build - Solo",
-      "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/Playlist_NoBuildBR_FastLanding",
       "ratingType": "nobuild"
     },
     {
@@ -12195,11 +12268,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 2,
       "maxSquads": -1,
       "maxTeamSize": 2,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 10,
       "name": "Zero Build - Duos",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/HabaneroZBM/Playlist_NoBuildBR_Habanero_Duo",
@@ -12231,11 +12304,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 1,
       "maxSquads": -1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 10,
       "name": "Zero Build - Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/HabaneroZBM/Playlist_NoBuildBR_Habanero_Solo",
@@ -12263,11 +12336,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 4,
       "maxSquads": -1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": 10,
       "name": "Zero Build - Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/HabaneroZBM/Playlist_NoBuildBR_Habanero_Squad",
@@ -12295,11 +12368,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 78,
+      "maxPlayers": 99,
       "maxSquadSize": 3,
       "maxSquads": -1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": 9,
       "name": "Zero Build - Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/HabaneroZBM/Playlist_NoBuildBR_Habanero_Trio",
@@ -12363,11 +12436,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 1,
       "maxSquads": -1,
       "maxTeamSize": 1,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Zero Build - Solo",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/Playlist_NoBuildBR_Solo",
@@ -12399,11 +12472,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 80,
+      "maxPlayers": 100,
       "maxSquadSize": 4,
       "maxSquads": -1,
       "maxTeamSize": 4,
-      "maxTeams": 80,
+      "maxTeams": 100,
       "minPlayers": -1,
       "name": "Zero Build - Squads",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/Playlist_NoBuildBR_Squad",
@@ -12465,11 +12538,11 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 78,
+      "maxPlayers": 99,
       "maxSquadSize": 3,
       "maxSquads": -1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": -1,
       "name": "Zero Build - Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/NoBuildBR/Playlist_NoBuildBR_Trio",
@@ -13382,8 +13455,7 @@
         "Plugin.Playlist.Exclude.YokeHop",
         "Plugin.Playlist.Exclude.YokeHopUnkind",
         "Plugin.Playlist.Exclude.HazelnutSpread",
-        "Plugin.Playlist.Exclude.Extraction",
-        "Plugin.Playlist.Exclude.Delilah.LootTables"
+        "Plugin.Playlist.Exclude.Extraction"
       ],
       "id": "Playlist_Respawn_Alt_MiniMobile",
       "isDefault": false,
@@ -13865,11 +13937,11 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.Sunflower",
         "Athena.Playlist.TrapsInNoBuild",
-        "Plugin.Playlist.BlastBerryZeroBuild"
+        "Plugin.Playlist.BlastBerryZeroBuild",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_BlastBerryNoBuildDuos_CTS",
       "isDefault": true,
@@ -14019,8 +14091,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_DashBerryNoBuildDuos_CTS",
       "isDefault": true,
@@ -14063,6 +14135,148 @@
       "name": "Tournament",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Showdown/Playlist_Showdown_Duos",
       "subName": "Duos"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.Extraction",
+        "Plugin.Playlist.Exclude.BrightCalm"
+      ],
+      "id": "Playlist_Showdown_FP_CTS_BrotherBouquetNoBuildSolo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/CTS/Playlist_Showdown_FP_CTS_BrotherBouquetNoBuildSolo",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.Extraction",
+        "Plugin.Playlist.Exclude.BrightCalm"
+      ],
+      "id": "Playlist_Showdown_FP_CTS_BrotherBouquetNoBuildSquads",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/CTS/Playlist_Showdown_FP_CTS_BrotherBouquetNoBuildSquads",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.Extraction",
+        "Plugin.Playlist.Exclude.BrightCalm"
+      ],
+      "id": "Playlist_Showdown_FP_CTS_BrotherBouquetSolo",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/CTS/Playlist_Showdown_FP_CTS_BrotherBouquetSolo",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.Extraction",
+        "Plugin.Playlist.Exclude.BrightCalm"
+      ],
+      "id": "Playlist_Showdown_FP_CTS_BrotherBouquetSquads",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/CTS/Playlist_Showdown_FP_CTS_BrotherBouquetSquads",
+      "ratingType": "fun",
+      "subName": "Squads"
     },
     {
       "accumulateToProfileStats": false,
@@ -14216,10 +14430,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_PiperBootNoBuildDuos_CTS",
       "isDefault": true,
@@ -14250,9 +14464,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_BlastBerry_Duos",
       "isDefault": true,
@@ -14287,8 +14501,8 @@
         "Athena.Playlist.Sunflower",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_BlastBerryNoBuildSolo_CTS",
       "isDefault": true,
@@ -14353,8 +14567,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_DashBerry_Duos",
       "isDefault": true,
@@ -14383,11 +14597,11 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.BlastBerry.NoBuildSolo",
         "Athena.Playlist.Solo",
-        "Athena.Playlist.NoBuildBR.Solo"
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_DashBerryNoBuildSolo_MES",
       "isDefault": true,
@@ -14419,8 +14633,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_MatchMist_Duos",
       "isDefault": true,
@@ -14452,11 +14666,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_PiperBoot_Duos",
       "isDefault": true,
@@ -14488,8 +14702,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_PunchBerry_Duos",
       "isDefault": true,
@@ -14521,8 +14735,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_RopeSmile_Duos",
       "isDefault": true,
@@ -14553,8 +14767,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_SourSpawn_Duos",
       "isDefault": true,
@@ -14586,8 +14800,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_SunflowerDuos",
       "isDefault": true,
@@ -14619,8 +14833,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_CTS_TimberStake_Duos",
       "isDefault": true,
@@ -14655,8 +14869,8 @@
         "Athena.Playlist.DashBerry",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_DashBerryNoBuildSolo_CTS",
       "isDefault": true,
@@ -14688,8 +14902,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_DashBerrySolo_CTS",
       "isDefault": true,
@@ -14862,8 +15076,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_JumpBearSolo_CTS",
       "isDefault": true,
@@ -14898,8 +15112,8 @@
         "Athena.Playlist.MatchMist",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_MatchMistNoBuildSolo_CTS",
       "isDefault": true,
@@ -14931,8 +15145,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_MatchMistSolo_CTS",
       "isDefault": true,
@@ -14967,10 +15181,10 @@
         "Athena.Playlist.PiperBoot",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_PiperBootNoBuildSolo_CTS",
       "isDefault": true,
@@ -15002,10 +15216,10 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_PiperBootSolo_CTS",
       "isDefault": true,
@@ -15038,8 +15252,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_PunchBerryNoBuildDuo_CTS",
       "isDefault": true,
@@ -15074,8 +15288,8 @@
         "Product.BlastBerry.NoBuild",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_PunchBerryNoBuildSolo_CTS",
       "isDefault": true,
@@ -15107,8 +15321,8 @@
         "Athena.Playlist.Solo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_PunchBerrySolo_CTS",
       "isDefault": true,
@@ -15143,8 +15357,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_RopeSmileNoBuildDuo_CTS",
       "isDefault": true,
@@ -15179,8 +15393,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_RopeSmileNoBuildSolo_CTS",
       "isDefault": true,
@@ -15212,8 +15426,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_RopeSmileSolo_CTS",
       "isDefault": true,
@@ -15281,8 +15495,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_SourSpawnSolo_CTS",
       "isDefault": true,
@@ -15317,8 +15531,8 @@
         "Athena.Playlist.TimberStake",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_TimberStakeNoBuildSolo_CTS",
       "isDefault": true,
@@ -15350,8 +15564,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_RE_TimberStakeSolo_CTS",
       "isDefault": true,
@@ -15411,8 +15625,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_SourSpawnNoBuildDuos_CTS",
       "isDefault": true,
@@ -15472,8 +15686,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_Showdown_TimberStakeNoBuildDuo_CTS",
       "isDefault": true,
@@ -16130,9 +16344,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_CR",
       "isDefault": true,
@@ -16163,9 +16377,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_Fill",
       "isDefault": true,
@@ -16196,9 +16410,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_NoFill",
       "isDefault": true,
@@ -16229,9 +16443,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_NPM",
       "isDefault": true,
@@ -16262,9 +16476,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_PBM",
       "isDefault": true,
@@ -16295,9 +16509,9 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryDuo_RC",
       "isDefault": true,
@@ -16329,11 +16543,11 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.Sunflower",
         "Athena.Playlist.TrapsInNoBuild",
-        "Plugin.Playlist.BlastBerryZeroBuild"
+        "Plugin.Playlist.BlastBerryZeroBuild",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_CR",
       "isDefault": true,
@@ -16365,9 +16579,9 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_Fill",
       "isDefault": true,
@@ -16401,7 +16615,8 @@
         "Plugin.Playlist.Tournament",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_NoFill",
       "isDefault": true,
@@ -16433,11 +16648,11 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.Sunflower",
         "Athena.Playlist.TrapsInNoBuild",
-        "Plugin.Playlist.BlastBerryZeroBuild"
+        "Plugin.Playlist.BlastBerryZeroBuild",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_NPM",
       "isDefault": true,
@@ -16469,11 +16684,11 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.Sunflower",
         "Athena.Playlist.TrapsInNoBuild",
-        "Plugin.Playlist.BlastBerryZeroBuild"
+        "Plugin.Playlist.BlastBerryZeroBuild",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_PBM",
       "isDefault": true,
@@ -16505,11 +16720,11 @@
         "Athena.Playlist.NoBuildBR.Duo",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.Sunflower",
         "Athena.Playlist.TrapsInNoBuild",
-        "Plugin.Playlist.BlastBerryZeroBuild"
+        "Plugin.Playlist.BlastBerryZeroBuild",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildDuo_RC",
       "isDefault": true,
@@ -16543,7 +16758,8 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildSquad_Fill",
       "isDefault": true,
@@ -16577,7 +16793,8 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerryNoBuildSquad_NoFill",
       "isDefault": true,
@@ -16609,7 +16826,8 @@
         "Plugin.Playlist.Tournament",
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.Build",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerrySquad_Fill",
       "isDefault": true,
@@ -16642,7 +16860,8 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.Build",
         "Athena.Playlist.BlastBerry.Tournament",
-        "Athena.Playlist.Sunflower"
+        "Athena.Playlist.Sunflower",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_BlastBerrySquad_NoFill",
       "isDefault": true,
@@ -17060,8 +17279,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_CR",
       "isDefault": true,
@@ -17094,8 +17313,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_Fill",
       "isDefault": true,
@@ -17129,8 +17348,8 @@
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_NoFill",
       "isDefault": true,
@@ -17162,8 +17381,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_NPM",
       "isDefault": true,
@@ -17195,8 +17414,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_PBM",
       "isDefault": true,
@@ -17228,8 +17447,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryDuo_RC",
       "isDefault": true,
@@ -17262,8 +17481,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildDuo_CR",
       "isDefault": true,
@@ -17296,8 +17515,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildDuo_NPM",
       "isDefault": true,
@@ -17330,8 +17549,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildDuo_PBM",
       "isDefault": true,
@@ -17364,8 +17583,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildDuo_RC",
       "isDefault": true,
@@ -17394,11 +17613,11 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.BlastBerry.NoBuildSolo",
         "Athena.Playlist.NoBuildBR.Solo",
-        "Athena.Playlist.Solo"
+        "Athena.Playlist.Solo",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildSolo_NPM_MES",
       "isDefault": true,
@@ -17427,11 +17646,11 @@
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Athena.Playlist.BlastBerry.NoBuildSolo",
         "Athena.Playlist.Solo",
-        "Athena.Playlist.NoBuildBR.Solo"
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_DashBerryNoBuildSolo_PBM_MES",
       "isDefault": true,
@@ -18180,6 +18399,38 @@
     },
     {
       "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Prove your skill in this competitive mode!  During each match, you'll earn points by either achieving high placements or eliminating multiple opponents.  As you gain points, you'll compete against tougher opponents with similar scores.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Plugin.Playlist.Arena",
+        "Athena.Playlist.Trios",
+        "Athena.Playlist.NoBuildBR.Trios",
+        "Athena.Playlist.NoBuildBR.Comp",
+        "Athena.MapDiscoverability.Disable",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Plugin.Playlist.ZeroBuild"
+      ],
+      "id": "Playlist_ShowdownTournament_FN_NoBuildBR_RC_Trios",
+      "isDefault": false,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 99,
+      "maxSquadSize": 3,
+      "maxSquads": 99,
+      "maxTeamSize": 3,
+      "maxTeams": 99,
+      "minPlayers": 99,
+      "name": "Trios Tournament",
+      "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Showdown/Tournament/RankedCups/Playlist_ShowdownTournament_FN_NoBuildBR_RC_Trios",
+      "ratingType": "ranked-br-combined"
+    },
+    {
+      "accumulateToProfileStats": false,
       "added": "2026-07-30T13:11:09Z",
       "description": "Prove your skill in this competitive mode!  During each match, you'll earn points by either achieving high placements or eliminating multiple opponents.  As you gain points, you'll compete against tougher opponents with similar scores.",
       "gameType": "EFortGameType::BRArena",
@@ -18485,6 +18736,36 @@
     },
     {
       "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Prove your skill in this competitive mode!  During each match, you'll earn points by either achieving high placements or eliminating multiple opponents.  As you gain points, you'll compete against tougher opponents with similar scores.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.33",
+        "Athena.Playlist.IsALargeTeamMode",
+        "Athena.Playlist.DefaultXP",
+        "Athena.Plugin.GameMod.Gasket",
+        "Plugin.Playlist.Arena",
+        "Athena.Playlist.Showdown.Crafting",
+        "Athena.MapDiscoverability.Disable"
+      ],
+      "id": "Playlist_ShowdownTournament_FN_RC_Trios",
+      "isDefault": false,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 99,
+      "maxSquadSize": 3,
+      "maxSquads": 99,
+      "maxTeamSize": 3,
+      "maxTeams": 99,
+      "minPlayers": 99,
+      "name": "Tournament",
+      "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Showdown/Tournament/RankedCups/Playlist_ShowdownTournament_FN_RC_Trios",
+      "ratingType": "ranked-br-combined",
+      "subName": "Trios"
+    },
+    {
+      "accumulateToProfileStats": false,
       "added": "2026-04-30T09:17:44Z",
       "description": "Prove your skill in this competitive mode!  During each match, you'll earn points by either achieving high placements or eliminating multiple opponents.  As you gain points, you'll compete against tougher opponents with similar scores.",
       "gameType": "EFortGameType::BRArena",
@@ -18700,8 +18981,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_FNCS_DashBerryDuos",
       "isDefault": true,
@@ -18792,8 +19073,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_FNCS_MatchMistDuos",
       "isDefault": true,
@@ -18941,8 +19222,8 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_FNCS_SunflowerDuos",
       "isDefault": true,
@@ -19172,6 +19453,751 @@
       "name": "Blitz Royale - Solo Showdown NoBuild",
       "path": "FortniteGame/Plugins/GameFeatures/ForbiddenFruitPlaylists/Content/Playlists/Showdown/Playlist_ShowdownTournament_ForbiddenFruitNoBuildSolo_NPM",
       "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Players start with a full kit of up coming Prototype items in a Team Rumble match",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.IsALargeTeamMode",
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.ItemsTest",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetItemTest",
+      "isDefault": false,
+      "isLargeTeamGame": true,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 40,
+      "maxSquadSize": 2,
+      "maxSquads": -1,
+      "maxTeamSize": 2,
+      "maxTeams": 40,
+      "minPlayers": 40,
+      "name": "Prototype Testing",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetItemTest",
+      "ratingType": "largeTeam",
+      "subName": "Duo"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_CR",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_CR",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_NPM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_NPM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_PBM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_PBM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_RC",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSolo_RC",
+      "ratingType": "ranked-br-combined"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_CR",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_CR",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_NPM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_NPM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_PBM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_PBM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Squad",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_RC",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuildSquads_RC",
+      "ratingType": "ranked-br-combined"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_CR",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_CR",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_NPM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_NPM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_PBM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_PBM",
+      "ratingType": "nobuild"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Playlist.NoBuildingMaterials",
+        "Athena.Playlist.NoBuildBR.Solo",
+        "Athena.Playlist.NoBuildBR.PluginLoot",
+        "Plugin.Playlist.ZeroBuild",
+        "Athena.Playlist.TrapsInNoBuild",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_RC",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Zero Build - Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_RC",
+      "ratingType": "ranked-br-combined"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSolo_CR",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSolo_CR",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSolo_NPM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSolo_NPM",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSolo_PBM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSolo_PBM",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Go it alone in a battle to be the last one standing.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Solo",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSolo_RC",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 1,
+      "maxSquads": -1,
+      "maxTeamSize": 1,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Solo",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSolo_RC",
+      "ratingType": "ranked-br-combined"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSquads_CR",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSquads_CR",
+      "ratingType": "fun",
+      "subName": "Squads"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSquads_NPM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSquads_NPM",
+      "ratingType": "fun",
+      "subName": "Squads"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSquads_PBM",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSquads_PBM",
+      "ratingType": "fun",
+      "subName": "Squads"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BRArena",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Athena.Playlist.BrotherBouquet",
+        "Behavior.Playlist.FirstPersonCamera",
+        "Product.BR.Tournament",
+        "Plugin.Playlist.Arena",
+        "Athena.MapDiscoverability.Disable",
+        "Plugin.Playlist.Exclude.BrightCalm",
+        "Plugin.Playlist.Exclude.Extraction"
+      ],
+      "id": "Playlist_ShowdownTournament_FP_BrotherBouquetSquads_RC",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": true,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": 100,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/BrotherBouquet/Content/Playlists/Competitive/Playlist_ShowdownTournament_FP_BrotherBouquetSquads_RC",
+      "ratingType": "ranked-br-combined",
+      "subName": "Squads"
     },
     {
       "accumulateToProfileStats": false,
@@ -19506,7 +20532,8 @@
         "Athena.Playlist.BlastBerry.Duo",
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
-        "Product.BlastBerry.Build"
+        "Product.BlastBerry.Build",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_ML_Test",
       "isDefault": true,
@@ -20221,11 +21248,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootDuos",
       "isDefault": true,
@@ -20257,11 +21284,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootDuos_CR",
       "isDefault": true,
@@ -20293,11 +21320,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootDuos_NPM",
       "isDefault": true,
@@ -20329,11 +21356,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootDuos_PBM",
       "isDefault": true,
@@ -20365,11 +21392,11 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Granted.Cooldown",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootDuos_RC",
       "isDefault": true,
@@ -20402,10 +21429,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootNoBuildDuos",
       "isDefault": true,
@@ -20438,10 +21465,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootNoBuildDuos_CR",
       "isDefault": true,
@@ -20474,10 +21501,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootNoBuildDuos_NPM",
       "isDefault": true,
@@ -20510,10 +21537,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootNoBuildDuos_PBM",
       "isDefault": true,
@@ -20546,10 +21573,10 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PiperBootNoBuildDuos_RC",
       "isDefault": true,
@@ -20581,8 +21608,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryDuo_CR",
       "isDefault": true,
@@ -20615,8 +21642,8 @@
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryDuo_NoFill",
       "isDefault": true,
@@ -20649,8 +21676,8 @@
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryDuo_NPM",
       "isDefault": true,
@@ -20682,8 +21709,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryDuo_PBM",
       "isDefault": true,
@@ -20716,8 +21743,8 @@
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryDuo_RC",
       "isDefault": true,
@@ -20750,8 +21777,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryNoBuildDuo_CR",
       "isDefault": true,
@@ -20784,8 +21811,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryNoBuildDuo_NPM",
       "isDefault": true,
@@ -20818,8 +21845,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryNoBuildDuo_PBM",
       "isDefault": true,
@@ -20852,8 +21879,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerryNoBuildDuo_RC",
       "isDefault": true,
@@ -20886,8 +21913,8 @@
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_PunchBerrySquad_NoFill",
       "isDefault": true,
@@ -20920,8 +21947,8 @@
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RC_DashBerryDuo_NoFill",
       "isDefault": true,
@@ -20986,8 +22013,8 @@
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RC_PunchBerryDuo_NoFill",
       "isDefault": true,
@@ -21081,8 +22108,8 @@
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RC_SunflowerDuo_NoFill",
       "isDefault": true,
@@ -21115,8 +22142,8 @@
         "Product.BlastBerry.Build",
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RC_TimberStakeDuo_NoFill",
       "isDefault": true,
@@ -21151,8 +22178,8 @@
         "Athena.Playlist.Sunflower",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_BlastBerryNoBuildSolo_CR",
       "isDefault": true,
@@ -21187,8 +22214,8 @@
         "Athena.Playlist.Sunflower",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_BlastBerryNoBuildSolo_NPM",
       "isDefault": true,
@@ -21223,8 +22250,8 @@
         "Athena.Playlist.Sunflower",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_BlastBerryNoBuildSolo_PBM",
       "isDefault": true,
@@ -21259,8 +22286,8 @@
         "Athena.Playlist.Sunflower",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_BlastBerryNoBuildSolo_RC",
       "isDefault": true,
@@ -21424,7 +22451,8 @@
         "Plugin.Playlist.Tournament",
         "Plugin.Playlist.BlastBerry",
         "Product.BlastBerry.Build",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_BlastBerrySquad_Fill",
       "isDefault": true,
@@ -21459,8 +22487,8 @@
         "Athena.Playlist.DashBerry",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerryNoBuildSolo_CR",
       "isDefault": true,
@@ -21495,8 +22523,8 @@
         "Athena.Playlist.DashBerry",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerryNoBuildSolo_NPM",
       "isDefault": true,
@@ -21531,8 +22559,8 @@
         "Athena.Playlist.DashBerry",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerryNoBuildSolo_PBM",
       "isDefault": true,
@@ -21567,8 +22595,8 @@
         "Athena.Playlist.DashBerry",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerryNoBuildSolo_RC",
       "isDefault": true,
@@ -21600,8 +22628,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerrySolo_CR",
       "isDefault": true,
@@ -21633,8 +22661,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerrySolo_NPM",
       "isDefault": true,
@@ -21666,8 +22694,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerrySolo_PBM",
       "isDefault": true,
@@ -21699,8 +22727,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.DashBerry",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_DashBerrySolo_RC",
       "isDefault": true,
@@ -21732,8 +22760,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearDuos_CR",
       "isDefault": true,
@@ -21765,8 +22793,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearDuos_NPM",
       "isDefault": true,
@@ -21798,8 +22826,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearDuos_PBM",
       "isDefault": true,
@@ -21831,8 +22859,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearDuos_RC",
       "isDefault": true,
@@ -22010,8 +23038,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearNoBuildSolo_CR",
       "isDefault": true,
@@ -22045,8 +23073,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearNoBuildSolo_NPM",
       "isDefault": true,
@@ -22080,8 +23108,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearNoBuildSolo_PBM",
       "isDefault": true,
@@ -22115,8 +23143,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.JumpBear",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_JumpBearNoBuildSolo_RC",
       "isDefault": true,
@@ -22280,8 +23308,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistDuos_CR",
       "isDefault": true,
@@ -22313,8 +23341,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistDuos_NPM",
       "isDefault": true,
@@ -22346,8 +23374,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistDuos_PBM",
       "isDefault": true,
@@ -22379,8 +23407,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistDuos_RC",
       "isDefault": true,
@@ -22415,8 +23443,8 @@
         "Athena.Playlist.MatchMist",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistNoBuildSolo_CR",
       "isDefault": true,
@@ -22451,8 +23479,8 @@
         "Athena.Playlist.MatchMist",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistNoBuildSolo_NPM",
       "isDefault": true,
@@ -22487,8 +23515,8 @@
         "Athena.Playlist.MatchMist",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistNoBuildSolo_PBM",
       "isDefault": true,
@@ -22523,8 +23551,8 @@
         "Athena.Playlist.MatchMist",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistNoBuildSolo_RC",
       "isDefault": true,
@@ -22556,8 +23584,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistSolo_CR",
       "isDefault": true,
@@ -22589,8 +23617,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistSolo_NPM",
       "isDefault": true,
@@ -22622,8 +23650,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistSolo_PBM",
       "isDefault": true,
@@ -22655,8 +23683,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.MatchMist",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_MatchMistSolo_RC",
       "isDefault": true,
@@ -22691,10 +23719,10 @@
         "Athena.Playlist.PiperBoot",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootNoBuildSolo_CR",
       "isDefault": true,
@@ -22729,10 +23757,10 @@
         "Athena.Playlist.PiperBoot",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootNoBuildSolo_NPM",
       "isDefault": true,
@@ -22767,10 +23795,10 @@
         "Athena.Playlist.PiperBoot",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootNoBuildSolo_PBM",
       "isDefault": true,
@@ -22805,10 +23833,10 @@
         "Athena.Playlist.PiperBoot",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootNoBuildSolo_RC",
       "isDefault": true,
@@ -22840,10 +23868,10 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootSolo_CR",
       "isDefault": true,
@@ -22875,10 +23903,10 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootSolo_NPM",
       "isDefault": true,
@@ -22910,10 +23938,10 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootSolo_PBM",
       "isDefault": true,
@@ -22945,10 +23973,10 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.PiperBoot",
-        "Athena.MapDiscoverability.Disable",
         "Athena.Playlist.BlastBerry.Tournament",
         "Plugin.Playlist.Exclude.YokeHop",
-        "Plugin.Playlist.Exclude.YokeHopUnkind"
+        "Plugin.Playlist.Exclude.YokeHopUnkind",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PiperBootSolo_RC",
       "isDefault": true,
@@ -22980,8 +24008,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryDuo_Icon",
       "isDefault": true,
@@ -23014,8 +24042,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_CR",
       "isDefault": true,
@@ -23048,8 +24076,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_NPM",
       "isDefault": true,
@@ -23082,8 +24110,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_PBM",
       "isDefault": true,
@@ -23116,8 +24144,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_RC",
       "isDefault": true,
@@ -23152,8 +24180,8 @@
         "Product.BlastBerry.NoBuild",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildSolo_CR",
       "isDefault": true,
@@ -23188,8 +24216,8 @@
         "Product.BlastBerry.NoBuild",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildSolo_NPM",
       "isDefault": true,
@@ -23224,8 +24252,8 @@
         "Product.BlastBerry.NoBuild",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildSolo_PBM",
       "isDefault": true,
@@ -23260,8 +24288,8 @@
         "Product.BlastBerry.NoBuild",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerryNoBuildSolo_RC",
       "isDefault": true,
@@ -23293,8 +24321,8 @@
         "Athena.Playlist.Solo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerrySolo_CR",
       "isDefault": true,
@@ -23326,8 +24354,8 @@
         "Athena.Playlist.Solo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerrySolo_NPM",
       "isDefault": true,
@@ -23359,8 +24387,8 @@
         "Athena.Playlist.Solo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerrySolo_PBM",
       "isDefault": true,
@@ -23392,8 +24420,8 @@
         "Athena.Playlist.Solo",
         "Athena.Playlist.PunchBerry",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_PunchBerrySolo_RC",
       "isDefault": true,
@@ -23425,8 +24453,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileDuos_CR",
       "isDefault": true,
@@ -23457,8 +24485,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileDuos_NPM",
       "isDefault": true,
@@ -23489,8 +24517,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileDuos_PBM",
       "isDefault": true,
@@ -23521,8 +24549,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileDuos_RC",
       "isDefault": true,
@@ -23557,8 +24585,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildDuo_CR",
       "isDefault": true,
@@ -23593,8 +24621,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildDuo_NPM",
       "isDefault": true,
@@ -23629,8 +24657,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildDuo_PBM",
       "isDefault": true,
@@ -23665,8 +24693,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildDuo_RC",
       "isDefault": true,
@@ -23701,8 +24729,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildSolo_CR",
       "isDefault": true,
@@ -23737,8 +24765,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildSolo_NPM",
       "isDefault": true,
@@ -23773,8 +24801,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildSolo_PBM",
       "isDefault": true,
@@ -23809,8 +24837,8 @@
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileNoBuildSolo_RC",
       "isDefault": true,
@@ -23842,8 +24870,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.RopeSmile",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_RopeSmileSolo_CR",
       "isDefault": true,
@@ -24118,8 +25146,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SourSpawnSolo_CR",
       "isDefault": true,
@@ -24151,8 +25179,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SourSpawnSolo_NPM",
       "isDefault": true,
@@ -24184,8 +25212,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SourSpawnSolo_PBM",
       "isDefault": true,
@@ -24217,8 +25245,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SourSpawnSolo_RC",
       "isDefault": true,
@@ -24250,7 +25278,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SquareClub",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubDuos",
       "isDefault": true,
@@ -24282,7 +25311,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SquareClub",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubDuos_CR",
       "isDefault": true,
@@ -24314,7 +25344,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SquareClub",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubDuos_NPM",
       "isDefault": true,
@@ -24346,7 +25377,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SquareClub",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubDuos_PBM",
       "isDefault": true,
@@ -24378,7 +25410,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SquareClub",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubDuos_RC",
       "isDefault": true,
@@ -24411,8 +25444,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SquareClub",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_SquareClubNoBuildDuos",
       "isDefault": true,
@@ -24447,8 +25480,8 @@
         "Athena.Playlist.TimberStake",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeNoBuildSolo_CR",
       "isDefault": true,
@@ -24483,8 +25516,8 @@
         "Athena.Playlist.TimberStake",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeNoBuildSolo_NPM",
       "isDefault": true,
@@ -24519,8 +25552,8 @@
         "Athena.Playlist.TimberStake",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeNoBuildSolo_PBM",
       "isDefault": true,
@@ -24555,8 +25588,8 @@
         "Athena.Playlist.TimberStake",
         "Plugin.Playlist.BlastBerryZeroBuild",
         "Athena.Playlist.TrapsInNoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeNoBuildSolo_RC",
       "isDefault": true,
@@ -24588,8 +25621,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeSolo_CR",
       "isDefault": true,
@@ -24621,8 +25654,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeSolo_NPM",
       "isDefault": true,
@@ -24654,8 +25687,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeSolo_PBM",
       "isDefault": true,
@@ -24687,8 +25720,8 @@
         "Athena.Playlist.Solo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_RE_TimberStakeSolo_RC",
       "isDefault": true,
@@ -24718,7 +25751,8 @@
         "Athena.Playlist.BlastBerry.Duo",
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Duo",
-        "Product.BlastBerry.Build"
+        "Product.BlastBerry.Build",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_REML_Test",
       "isDefault": true,
@@ -24835,8 +25869,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnDuos",
       "isDefault": true,
@@ -24867,8 +25901,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnDuos_CR",
       "isDefault": true,
@@ -24899,8 +25933,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnDuos_NPM",
       "isDefault": true,
@@ -24931,8 +25965,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnDuos_PBM",
       "isDefault": true,
@@ -24963,8 +25997,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnDuos_RC",
       "isDefault": true,
@@ -24997,8 +26031,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnNoBuildDuos",
       "isDefault": true,
@@ -25031,8 +26065,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnNoBuildDuos_CR",
       "isDefault": true,
@@ -25065,8 +26099,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnNoBuildDuos_NPM",
       "isDefault": true,
@@ -25099,8 +26133,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnNoBuildDuos_PBM",
       "isDefault": true,
@@ -25133,8 +26167,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.SourSpawn",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SourSpawnNoBuildDuos_RC",
       "isDefault": true,
@@ -25195,8 +26229,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerDuo_Fill",
       "isDefault": true,
@@ -25229,8 +26263,8 @@
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerDuo_NoFill",
       "isDefault": true,
@@ -25263,8 +26297,8 @@
         "Athena.Playlist.Duo",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerNoBuildDuo_Fill",
       "isDefault": true,
@@ -25298,8 +26332,8 @@
         "Plugin.Playlist.Tournament",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerNoBuildDuo_NoFill",
       "isDefault": true,
@@ -25333,8 +26367,8 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerNoBuildSquad_Fill",
       "isDefault": true,
@@ -25368,8 +26402,8 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.NoBuild",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerNoBuildSquad_NoFill",
       "isDefault": true,
@@ -25402,8 +26436,8 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerSquad_Fill",
       "isDefault": true,
@@ -25436,8 +26470,8 @@
         "Plugin.Playlist.BlastBerry",
         "Athena.Playlist.Sunflower",
         "Product.BlastBerry.Build",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_SunflowerSquad_NoFill",
       "isDefault": true,
@@ -25469,8 +26503,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeDuo_CR",
       "isDefault": true,
@@ -25502,8 +26536,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeDuo_NPM",
       "isDefault": true,
@@ -25535,8 +26569,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeDuo_PBM",
       "isDefault": true,
@@ -25568,8 +26602,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.Build",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeDuo_RC",
       "isDefault": true,
@@ -25602,8 +26636,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeNoBuildDuo_CR",
       "isDefault": true,
@@ -25636,8 +26670,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeNoBuildDuo_NPM",
       "isDefault": true,
@@ -25670,8 +26704,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeNoBuildDuo_PBM",
       "isDefault": true,
@@ -25704,8 +26738,8 @@
         "Athena.Playlist.Duo",
         "Product.BlastBerry.NoBuild",
         "Athena.Playlist.TimberStake",
-        "Athena.MapDiscoverability.Disable",
-        "Athena.Playlist.BlastBerry.Tournament"
+        "Athena.Playlist.BlastBerry.Tournament",
+        "Athena.MapDiscoverability.Disable"
       ],
       "id": "Playlist_ShowdownTournament_TimberStakeNoBuildDuo_RC",
       "isDefault": true,
@@ -27486,14 +28520,44 @@
       "isLargeTeamGame": false,
       "isLimitedTimeMode": false,
       "isTournament": false,
-      "maxPlayers": 78,
+      "maxPlayers": 99,
       "maxSquadSize": 3,
       "maxSquads": -1,
       "maxTeamSize": 3,
-      "maxTeams": 78,
+      "maxTeams": 99,
       "minPlayers": -1,
       "name": "Trios",
       "path": "FortniteGame/Plugins/GameFeatures/BRPlaylists/Content/Athena/Playlists/Trios/Playlist_Trios",
+      "ratingType": "fun"
+    },
+    {
+      "accumulateToProfileStats": false,
+      "added": "2026-12-06T05:16:59Z",
+      "description": "Group up and outlast all of the other squads gunning for victory.",
+      "gameType": "EFortGameType::BR",
+      "gameplayTags": [
+        "Athena.Playlist.DefaultXP",
+        "Athena.Playlist.Default",
+        "Athena.Playlist.Core",
+        "Athena.Playlist.Squad",
+        "Athena.Plugin.GameMod.Gasket",
+        "Athena.Quests.NoBuild.Exclude",
+        "Behavior.Playlist.UseTimeSlicedWorldReady",
+        "Plugin.Playlist.VegaMapTest"
+      ],
+      "id": "Playlist_VegaMapTest",
+      "isDefault": true,
+      "isLargeTeamGame": false,
+      "isLimitedTimeMode": false,
+      "isTournament": false,
+      "maxPlayers": 100,
+      "maxSquadSize": 4,
+      "maxSquads": -1,
+      "maxTeamSize": 4,
+      "maxTeams": 100,
+      "minPlayers": -1,
+      "name": "Squads",
+      "path": "FortniteGame/Plugins/GameFeatures/VegaMapTest/Content/Playlist/Playlist_VegaMapTest",
       "ratingType": "fun"
     },
     {
