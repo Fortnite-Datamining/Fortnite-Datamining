@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-06
+- **15:07** BR Cosmetics, Instruments, Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +21 new (Nousagi Bunny, Pekora's Mic, Sukonbu Plushie, Fubuki's Mic, Usada Pekora, +16 more) - -2 removed
 - **05:32** Build update: `++Fortnite+Release-44.00-CL-61084164`
 
 ## 2026-12-05
