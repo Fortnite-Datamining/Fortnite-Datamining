@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-07
+- **03:41** BR Cosmetics, Item Shop, AES Keys - +42 new (Skibidi, Great White Sword, Branded Brawler, Arctica, Modern Summit, +37 more) - -53 removed
+
 ## 2026-12-06
 - **22:25** Epic Content Pages
 - **15:07** BR Cosmetics, Instruments, Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +21 new (Nousagi Bunny, Pekora's Mic, Sukonbu Plushie, Fubuki's Mic, Usada Pekora, +16 more) - -2 removed
