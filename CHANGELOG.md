@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-08
+- **15:14** Item Shop, News - +1 new (See Victory Up Close) - -1 removed
 - **03:57** BR Cosmetics, Jam Tracks, Item Shop, Epic Content Pages - +73 new (Airlift, Kyle Broflovski, Drill-Bit Destroyer, Butters Stotch, Meowdas Sphynx, +68 more) - -78 removed
 
 ## 2026-12-07
