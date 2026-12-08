@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-08
+- **03:57** BR Cosmetics, Jam Tracks, Item Shop, Epic Content Pages - +73 new (Airlift, Kyle Broflovski, Drill-Bit Destroyer, Butters Stotch, Meowdas Sphynx, +68 more) - -78 removed
+
 ## 2026-12-07
 - **14:36** BR Cosmetics, Item Shop, News, Epic Content Pages - +1 new (More Sprite Dust and XP) - -1 removed
 - **03:41** BR Cosmetics, Item Shop, AES Keys - +42 new (Skibidi, Great White Sword, Branded Brawler, Arctica, Modern Summit, +37 more) - -53 removed
