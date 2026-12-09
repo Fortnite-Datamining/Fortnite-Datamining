@@ -64841,6 +64841,45 @@
       }
     },
     {
+      "added": "2026-12-08T16:30:52Z",
+      "description": "Welcome to Doomsday.",
+      "dynamicPakId": "1023",
+      "id": "Backpack_TromboneWandReward",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_trombonewandreward/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_trombonewandreward/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_trombonewandreward/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Doomsday A",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "MARVEL SERIES",
+        "value": "marvel"
+      },
+      "series": {
+        "backendValue": "MarvelSeries",
+        "colors": [
+          "ed1c24ff",
+          "d60203ff",
+          "b30102ff",
+          "610709ff",
+          "280102ff"
+        ],
+        "value": "MARVEL SERIES"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
       "added": "2022-10-18T23:49:57Z",
       "description": "Legend has it that it was written by the Dark Ones.",
       "id": "Backpack_Troops",
@@ -336637,6 +336676,45 @@
         "value": "Icon Series"
       },
       "showcaseVideo": "savdYmQ--ck",
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
+      "added": "2026-12-09T00:00:00Z",
+      "description": "Can't forget your destiny.",
+      "dynamicPakId": "1019",
+      "id": "EID_CleverMagnet",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_clevermagnet/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_clevermagnet/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Me Rehúso",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -627380,6 +627458,36 @@
         "backendValue": "BelowRoyalty",
         "text": "Part of the Underworld King set.",
         "value": "Underworld King"
+      },
+      "type": {
+        "backendValue": "AthenaSpray",
+        "displayValue": "Spray",
+        "value": "spray"
+      }
+    },
+    {
+      "added": "2026-12-08T16:30:52Z",
+      "description": "Leave your mark.",
+      "dynamicPakId": "1010",
+      "id": "Spray_DashCrumpled",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/spray_dashcrumpled/icon.png",
+        "other": {
+          "decal": "https://fortnite-api.com/images/cosmetics/br/spray_dashcrumpled/decal.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_dashcrumpled/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Echoes of Doom",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "AthenaSpray",
