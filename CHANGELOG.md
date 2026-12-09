@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-09
+- **13:11** BR Cosmetics, Item Shop
 - **01:22** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +57 new (Doomsday A, Me Rehúso, Echoes of Doom, Frozen Gear Bundle, Cozy Chomps, +52 more) - -23 removed
 
 ## 2026-12-08
