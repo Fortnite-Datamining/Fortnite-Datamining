@@ -20259,6 +20259,42 @@
       }
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Honored weapons from the Hall of Warriors.",
+      "dynamicPakId": "1017",
+      "id": "Backpack_FilterSamba",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_filtersamba/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_filtersamba/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_filtersamba/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.FilterSamba"
+      ],
+      "name": "Golden Spear & Shield",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
       "added": "2025-12-22T00:00:00Z",
       "description": "Delivering the punch line. BANG!",
       "id": "Backpack_FinchVisit",
@@ -24820,6 +24856,39 @@
         "value": "Rick, C-137"
       },
       "showcaseVideo": "QkiHqQz1Mgo",
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "When you have been trained, you may eat.",
+      "dynamicPakId": "1017",
+      "id": "Backpack_GeoidTusk",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_geoidtusk/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_geoidtusk/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Po's Dumplings",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
       "type": {
         "backendValue": "AthenaBackpack",
         "displayValue": "Back Bling",
@@ -35981,6 +36050,57 @@
             }
           ],
           "type": "Style"
+        }
+      ]
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Designed to contain Tai Lung in the Chorh-Gom Prison.",
+      "dynamicPakId": "1017",
+      "id": "Backpack_MatchHockey",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_matchhockey/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_matchhockey/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_matchhockey/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Tortoise-Shell Restraint",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      },
+      "variants": [
+        {
+          "channel": "Parts",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/backpack_matchhockey/variants/parts/stage1.png",
+              "name": "on",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/backpack_matchhockey/variants/parts/stage2.png",
+              "name": "off",
+              "tag": "Stage2"
+            }
+          ],
+          "type": "reactivity"
         }
       ]
     },
@@ -141344,6 +141464,44 @@
       ]
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "A kung fu master of incredible strength.",
+      "dynamicPakId": "1017",
+      "id": "Character_FilterSamba",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/icon.png",
+        "lego": {
+          "large": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/large.png",
+          "small": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/small.png",
+          "wide": "https://fortnite-api.com/images/cosmetics/lego/character_filtersamba/wide.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_filtersamba/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Master Tigress",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
       "added": "2025-12-22T00:00:00Z",
       "description": "Re-emerged leader of the Jokerz with a lil birdie's secret.",
       "id": "Character_FinchVisit",
@@ -146592,6 +146750,48 @@
         "backendValue": "MainStake",
         "text": "Part of the Mr. Meeseeks set.",
         "value": "Mr. Meeseeks"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Skadoosh.",
+      "dynamicPakId": "1017",
+      "id": "Character_GeoidTusk",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/icon.png",
+        "lego": {
+          "large": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/large.png",
+          "small": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/small.png",
+          "wide": "https://fortnite-api.com/images/cosmetics/lego/character_geoidtusk/wide.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.Special.XLarge",
+        "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "name": "Po",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "AthenaCharacter",
@@ -165378,6 +165578,44 @@
         "backendValue": "FallAccount",
         "text": "Part of the Descent's Reckoning set.",
         "value": "Descent's Reckoning"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Master Shifu's former favorite student.",
+      "dynamicPakId": "1017",
+      "id": "Character_MatchHockey",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/icon.png",
+        "lego": {
+          "large": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/large.png",
+          "small": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/small.png",
+          "wide": "https://fortnite-api.com/images/cosmetics/lego/character_matchhockey/wide.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_matchhockey/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Tai Lung",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "AthenaCharacter",
@@ -314569,6 +314807,57 @@
       ]
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "The kung fu master of Po and the Furious Five.",
+      "dynamicPakId": "1017",
+      "id": "Companion_DiaryFlash",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/smallicon.png"
+      },
+      "name": "Master Shifu",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "CosmeticCompanion",
+        "displayValue": "Sidekick",
+        "value": "sidekick"
+      },
+      "variants": [
+        {
+          "channel": "Emote",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/variants/emote/companionemote0.png",
+              "name": "Shifu's Training",
+              "tag": "CompanionEmote0"
+            }
+          ],
+          "type": "Sidekick Emote"
+        },
+        {
+          "channel": "Outfit",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/variants/outfit/stage1.png",
+              "name": "Master Shifu",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_diaryflash/variants/outfit/stage2.png",
+              "name": "Green (Robe)",
+              "tag": "Stage2"
+            }
+          ],
+          "type": "Style"
+        }
+      ]
+    },
+    {
       "added": "2025-11-07T14:02:24Z",
       "description": "No bark, all bite.",
       "id": "Companion_DoveSlide",
@@ -349428,6 +349717,38 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "A classic, chaotic battle technique.",
+      "dynamicPakId": "1017",
+      "id": "EID_GeoidTusk",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_geoidtusk/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Stiltin'",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "AthenaDance",
@@ -415535,6 +415856,37 @@
       }
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1017",
+      "id": "Emoticon_GeoidTuskCup",
+      "images": {
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_geoidtuskcup/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Po!",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
       "added": "2025-10-09T08:45:50Z",
       "description": "Express yourself on the battlefield.",
       "id": "Emoticon_GnatGala",
@@ -456218,6 +456570,42 @@
         "backendValue": "MainStake",
         "text": "Part of the Mr. Meeseeks set.",
         "value": "Mr. Meeseeks"
+      },
+      "type": {
+        "backendValue": "AthenaLoadingScreen",
+        "displayValue": "Loading Screen",
+        "value": "loadingscreen"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Master Shifu never makes it easy.",
+      "dynamicPakId": "1017",
+      "id": "LoadingScreen_GeoidTusk",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_geoidtusk/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_geoidtusk/icon.png",
+        "other": {
+          "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_geoidtusk/background.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Po's Training",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "AthenaLoadingScreen",
@@ -516620,6 +517008,42 @@
       }
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "A great weapon honored in the Hall of Warriors.",
+      "dynamicPakId": "1017",
+      "id": "Pickaxe_FilterSamba",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_filtersamba/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_filtersamba/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_filtersamba/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.FilterSamba"
+      ],
+      "name": "Golden Spear",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
       "added": "2025-12-22T00:00:00Z",
       "description": "Cobbled together with bits and bobs from the factory.",
       "id": "Pickaxe_FinchVisit",
@@ -520030,6 +520454,39 @@
         "backendValue": "MainStake",
         "text": "Part of the Mr. Meeseeks set.",
         "value": "Mr. Meeseeks"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "So sharp you can cut yourself just by looking.",
+      "dynamicPakId": "1017",
+      "id": "Pickaxe_GeoidTusk",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_geoidtusk/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_geoidtusk/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Sword of Heroes",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "AthenaPickaxe",
@@ -563959,6 +564416,62 @@
       ]
     },
     {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Resides in the Hall of Warriors.",
+      "dynamicPakId": "1017",
+      "id": "Pickaxe_MatchHockey",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Tai Lung's Sword",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      },
+      "variants": [
+        {
+          "channel": "Material",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/variants/material/mat1.png",
+              "name": "Reactivity",
+              "tag": "Mat1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/variants/material/mat2.png",
+              "name": "Off",
+              "tag": "Mat2"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_matchhockey/variants/material/mat3.png",
+              "name": "On",
+              "tag": "Mat3"
+            }
+          ],
+          "type": "FX"
+        }
+      ]
+    },
+    {
       "added": "2026-07-16T08:32:04Z",
       "description": "Give them the L.",
       "id": "Pickaxe_MatteDecoy_Guitar",
@@ -598750,6 +599263,39 @@
         "backendValue": "WildDepot",
         "text": "Part of the Jordan Shoes set.",
         "value": "Jordan Shoes"
+      },
+      "type": {
+        "backendValue": "CosmeticShoes",
+        "displayValue": "Shoes",
+        "value": "shoe"
+      }
+    },
+    {
+      "added": "2026-12-10T15:00:18Z",
+      "description": "Show 'em off.",
+      "dynamicPakId": "1017",
+      "id": "Shoes_GeoidTusk",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/shoes_geoidtusk/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/shoes_geoidtusk/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/shoes_geoidtusk/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Po Slippers",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LongTower",
+        "text": "Part of the Set_10 set.",
+        "value": "Set_10"
       },
       "type": {
         "backendValue": "CosmeticShoes",

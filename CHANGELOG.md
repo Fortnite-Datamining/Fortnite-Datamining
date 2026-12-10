@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-10
+- **19:58** BR Cosmetics, LEGO Cosmetics, Jam Tracks, AES Keys, Banners, Epic Content Pages - +25 new (Golden Spear & Shield, Po's Dumplings, Tortoise-Shell Restraint, Master Tigress, Po, +20 more)
 - **04:22** BR Cosmetics, Instruments, Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +55 new (Posty's Claymore, Stoney Bat, Posty’s Les Paul, Post Malone, Young Stoney, +50 more) - -32 removed
 
 ## 2026-12-09
