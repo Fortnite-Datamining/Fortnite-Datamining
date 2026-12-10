@@ -24,12 +24,12 @@ Current build: `++Fortnite+Release-44.00-CL-61084164`
 
 | Category | Items |
 |----------|-------|
-| BR Cosmetics | 17,061 |
+| BR Cosmetics | 17,078 |
 | Cars | 1,889 |
-| Instruments | 327 |
+| Instruments | 328 |
 | LEGO Cosmetics | 2,551 |
 | LEGO Kits | 497 |
-| Jam Tracks | 781 |
+| Jam Tracks | 784 |
 | Beans | 1,748 |
 | Banners | 1,037 |
 | Playlists | 906 |
