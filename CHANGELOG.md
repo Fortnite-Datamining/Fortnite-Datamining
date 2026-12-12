@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-12
+- **03:33** BR Cosmetics, Item Shop, News, Banners, Epic Content Pages - +67 new (Raphael, Soul Candy, Taming Flame, Oink Lid, Chest Bump, +62 more) - -35 removed
+
 ## 2026-12-11
 - **10:01** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +82 new (Cicada, adidas Superstar OG 'White', Elite Mongraal, Boom Bag, Air Jordan 4 Retro ‘Motorsports’, +77 more) - -67 removed
 
