@@ -160592,6 +160592,50 @@
       }
     },
     {
+      "added": "2026-12-12T17:20:54Z",
+      "description": "Hello, neighbor...",
+      "dynamicPakId": "1041",
+      "id": "Character_LarkEarwig",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_larkearwig/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_larkearwig/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_larkearwig/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Theodore Peterson",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Gaming Legends Series",
+        "value": "gaminglegends"
+      },
+      "series": {
+        "backendValue": "PlatformSeries",
+        "colors": [
+          "8078ffff",
+          "5328d6ff",
+          "3e1398ff",
+          "28085fff",
+          "0d0027ff"
+        ],
+        "value": "Gaming Legends Series"
+      },
+      "set": {
+        "backendValue": "IllRainbow",
+        "text": "Part of the Hello Neighbor set.",
+        "value": "Hello Neighbor"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
       "added": "2024-12-18T12:19:13Z",
       "description": "Vigilante. Survivor. Slayer of monsters.",
       "id": "Character_LastHour",
@@ -355797,6 +355841,7 @@
         "text": "Part of the Set_09 set.",
         "value": "Set_09"
       },
+      "showcaseVideo": "segzcyZs7M8",
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -360550,6 +360595,7 @@
         "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
         "value": "Icon Series"
       },
+      "showcaseVideo": "JWW5wbD9Nsw",
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -458991,6 +459037,53 @@
         "backendValue": "FishPalace",
         "text": "Part of the Koi Kingdom set.",
         "value": "Koi Kingdom"
+      },
+      "type": {
+        "backendValue": "AthenaLoadingScreen",
+        "displayValue": "Loading Screen",
+        "value": "loadingscreen"
+      }
+    },
+    {
+      "added": "2026-12-12T17:20:54Z",
+      "description": "He's feeling neighborly.",
+      "dynamicPakId": "1041",
+      "id": "LoadingScreen_LarkEarwig",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_larkearwig/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_larkearwig/icon.png",
+        "other": {
+          "background": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_larkearwig/background.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/loadingscreen_larkearwig/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Neighborhood Watch",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Gaming Legends Series",
+        "value": "gaminglegends"
+      },
+      "series": {
+        "backendValue": "PlatformSeries",
+        "colors": [
+          "8078ffff",
+          "5328d6ff",
+          "3e1398ff",
+          "28085fff",
+          "0d0027ff"
+        ],
+        "value": "Gaming Legends Series"
+      },
+      "set": {
+        "backendValue": "IllRainbow",
+        "text": "Part of the Hello Neighbor set.",
+        "value": "Hello Neighbor"
       },
       "type": {
         "backendValue": "AthenaLoadingScreen",
