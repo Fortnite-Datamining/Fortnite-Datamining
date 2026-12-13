@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-13
+- **08:03** Item Shop, News, Epic Content Pages - +34 new (Shortwave, Master Shifu, Fishy Flourish, Air Jordan 10 Retro OG ‘Shadow’, Tai Lung's Sword, +29 more) - -61 removed
+
 ## 2026-12-12
 - **19:13** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +4 new (Theodore Peterson, Neighborhood Watch, Infinite Hours Until 4 PM ET, Drake Outfits) - -2 removed
 - **03:33** BR Cosmetics, Item Shop, News, Banners, Epic Content Pages - +67 new (Raphael, Soul Candy, Taming Flame, Oink Lid, Chest Bump, +62 more) - -35 removed
