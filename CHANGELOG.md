@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-14
+- **13:16** Item Shop - +75 new (Ski Boot, Mogul Master (USA), Fruit Punchers, Winter Ski Bundle (CAN), Alpine Ace (FRA), +70 more) - -45 removed
+
 ## 2026-12-13
 - **23:58** BR Cosmetics, Item Shop
 - **08:03** Item Shop, News, Epic Content Pages - +34 new (Shortwave, Master Shifu, Fishy Flourish, Air Jordan 10 Retro OG ‘Shadow’, Tai Lung's Sword, +29 more) - -61 removed
