@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-15
+- **10:55** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +75 new (Bangaranga, Toothpick, The Golden Spatula, Patrick Star, Jellyfish Jam, +70 more) - -81 removed
+
 ## 2026-12-14
 - **13:16** Item Shop - +75 new (Ski Boot, Mogul Master (USA), Fruit Punchers, Winter Ski Bundle (CAN), Alpine Ace (FRA), +70 more) - -45 removed
 
