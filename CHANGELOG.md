@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-16
+- **15:45** News, Epic Content Pages - +1 new (Winterfest Returns December 17) - -1 removed
 - **04:55** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +47 new (The Girl, David Beckham Bundle, Moxie's Shurikens, Chugga-Chugga, Triple Threat Reddysh, +42 more) - -39 removed
 
 ## 2026-12-15
