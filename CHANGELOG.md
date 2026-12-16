@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-16
+- **04:55** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +47 new (The Girl, David Beckham Bundle, Moxie's Shurikens, Chugga-Chugga, Triple Threat Reddysh, +42 more) - -39 removed
+
 ## 2026-12-15
 - **10:55** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +75 new (Bangaranga, Toothpick, The Golden Spatula, Patrick Star, Jellyfish Jam, +70 more) - -81 removed
 
