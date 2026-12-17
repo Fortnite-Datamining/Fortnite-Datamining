@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-17
+- **09:23** BR Cosmetics, Jam Tracks, Banners - +2 new (Carol of the Bells, Deck The Wall)
 - **02:58** Item Shop - +29 new (Nike Air Force 1 'Berserker', Enduring Cape, Tootsee, Neva Play, Air Jordan 4 Nigel 'Brick by Brick', +24 more) - -103 removed
 
 ## 2026-12-16
