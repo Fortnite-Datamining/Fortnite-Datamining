@@ -2301,10 +2301,154 @@
     "arena_info": {
       "_type": "Leaderboards Info"
     },
-    "lastModified": "2026-09-04T20:31:53.576Z",
+    "lastModified": "2026-12-02T14:10:02.437Z",
     "leaderboard_info": {
       "_type": "Leaderboards Info",
       "leaderboards": [
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "UNREAL_TEAM_ELIMS_STAT_INDEX",
+            "UNREAL_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "UNREAL_TEAM_ELIMS_STAT_INDEX",
+            "UNREAL_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Unreal_LeaderboardDef",
+          "leaderboard_name": "Unreal",
+          "match_history_tracked_stats": [
+            "UNREAL_TEAM_ELIMS_STAT_INDEX",
+            "UNREAL_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "CHAMPION_TEAM_ELIMS_STAT_INDEX",
+            "CHAMPION_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "CHAMPION_TEAM_ELIMS_STAT_INDEX",
+            "CHAMPION_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Champion_LeaderboardDef",
+          "leaderboard_name": "Champion",
+          "match_history_tracked_stats": [
+            "CHAMPION_TEAM_ELIMS_STAT_INDEX",
+            "CHAMPION_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "ELITE_TEAM_ELIMS_STAT_INDEX",
+            "ELITE_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "ELITE_TEAM_ELIMS_STAT_INDEX",
+            "ELITE_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Elite_LeaderboardDef",
+          "leaderboard_name": "Elite",
+          "match_history_tracked_stats": [
+            "ELITE_TEAM_ELIMS_STAT_INDEX",
+            "ELITE_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "DIAMOND_TEAM_ELIMS_STAT_INDEX",
+            "DIAMOND_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "DIAMOND_TEAM_ELIMS_STAT_INDEX",
+            "DIAMOND_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Diamond_LeaderboardDef",
+          "leaderboard_name": "Diamond",
+          "match_history_tracked_stats": [
+            "DIAMOND_TEAM_ELIMS_STAT_INDEX",
+            "DIAMOND_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "PLATINUM_TEAM_ELIMS_STAT_INDEX",
+            "PLATINUM_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "PLATINUM_TEAM_ELIMS_STAT_INDEX",
+            "PLATINUM_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Platinum_LeaderboardDef",
+          "leaderboard_name": "Platinum",
+          "match_history_tracked_stats": [
+            "PLATINUM_TEAM_ELIMS_STAT_INDEX",
+            "PLATINUM_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "GOLD_TEAM_ELIMS_STAT_INDEX",
+            "GOLD_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "GOLD_TEAM_ELIMS_STAT_INDEX",
+            "GOLD_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Gold_LeaderboardDef",
+          "leaderboard_name": "Gold",
+          "match_history_tracked_stats": [
+            "GOLD_TEAM_ELIMS_STAT_INDEX",
+            "GOLD_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "SILVER_TEAM_ELIMS_STAT_INDEX",
+            "SILVER_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "SILVER_TEAM_ELIMS_STAT_INDEX",
+            "SILVER_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Silver_LeaderboardDef",
+          "leaderboard_name": "Silver",
+          "match_history_tracked_stats": [
+            "SILVER_TEAM_ELIMS_STAT_INDEX",
+            "SILVER_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
+        {
+          "_type": "Leaderboard Display Info",
+          "details_panel_tracked_stats": [
+            "BRONZE_TEAM_ELIMS_STAT_INDEX",
+            "BRONZE_PLACEMENT_STAT_INDEX"
+          ],
+          "displayed_tracked_stat": [
+            "BRONZE_TEAM_ELIMS_STAT_INDEX",
+            "BRONZE_PLACEMENT_STAT_INDEX"
+          ],
+          "leaderboard_id": "Ranked_Cup_Trios_Bronze_LeaderboardDef",
+          "leaderboard_name": "Bronze",
+          "match_history_tracked_stats": [
+            "BRONZE_TEAM_ELIMS_STAT_INDEX",
+            "BRONZE_PLACEMENT_STAT_INDEX"
+          ],
+          "show_details_panel": true
+        },
         {
           "_type": "Leaderboard Display Info",
           "details_panel_tracked_stats": [
@@ -68280,6 +68424,51 @@
         },
         {
           "_type": "Tournament Display Info",
+          "background_left_color": "7C5F3B",
+          "background_right_color": "F5D78A",
+          "background_text_color": "161616",
+          "details_description": "Answer the call of the desert! Team up with a partner and drop into the Chani Cup Battle Royale for a chance to earn exclusive Chani cosmetic rewards. Play up to 11 matches and climb the leaderboard: top teams in each region will earn the top cosmetic rewards (top 500 in EU; top 350 in NAE; top 100 in BR and NAW; top 50 in OCE, ASIA, ME). Score at least 8 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Chani Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-seatbelt-chani-competitivecup-notag-discovertile-1920x1080-1920x1080-fa71289edb7b.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-solotexture-800x800-800x800-04ae6c21ad3a.jpg",
+          "title_line_1": "Chani Cup",
+          "title_line_2": "Battle Royale",
+          "tournament_display_id": "s44_chani_br",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-grouptexture-1560x1024-1560x1024-b97e018defa9.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "7C5F3B",
+          "background_right_color": "F5D78A",
+          "background_text_color": "161616",
+          "details_description": "Answer the call of the desert! Team up with a partner and drop into the Chani Cup Zero Build for a chance to earn exclusive Chani cosmetic rewards. Play up to 11 matches and climb the leaderboard: top teams in each region will earn the top cosmetic rewards (top 500 in EU; top 350 in NAE; top 100 in BR and NAW; top 50 in OCE, ASIA, ME). Score at least 8 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Chani Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-seatbelt-chani-competitivecup-zb-discovertile-1920x1080-1920x1080-f0af887b326d.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-solotexture-800x800-800x800-04ae6c21ad3a.jpg",
+          "title_line_1": "Chani Cup",
+          "title_line_2": "Zero Build",
+          "tournament_display_id": "s44_chani_zb",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-grouptexture-1560x1024-1560x1024-b97e018defa9.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "7C5F3B",
+          "background_right_color": "F5D78A",
+          "background_text_color": "161616",
+          "details_description": "Mobile players, the desert awaits! Drop into the Chani Mobile Cup, a tournament played with touch-only controls, for a chance to earn exclusive Chani cosmetic rewards. Play up to 8 matches and climb the leaderboard: top players in each region will earn the top cosmetic rewards (top 200 in EU; top 150 in NAE; top 30 in BR, NAW, OCE, ASIA, ME). Score at least 5 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Chani Mobile Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-seatbelt-chani-competitivecup-mobile-discovertile-1920x1080-1920x1080-e18489d544bc.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-solotexture-800x800-800x800-04ae6c21ad3a.jpg",
+          "title_line_1": "Chani Mobile Cup",
+          "title_line_2": "",
+          "tournament_display_id": "s44_chani_mobile",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-grouptexture-1560x1024-1560x1024-b97e018defa9.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
           "background_left_color": "252424",
           "background_right_color": "3c3b3c",
           "background_text_color": "161616",
@@ -75008,6 +75197,110 @@
           "title_line_2": "",
           "tournament_display_id": "s42_fncssolos_reload_qual",
           "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-39-00-comp-fncs2026update-in-game-tab-1560x1024-1560x1024-1ac6399a65cc.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "040F1D",
+          "background_right_color": "1E326E",
+          "background_text_color": "161616",
+          "background_title": "",
+          "base_color": "",
+          "details_description": "Grab your duo and drop into the Fortnite Reload Championship! The competition kicks off with Round 1, featuring one two-and-a-half-hour session with up to 12 matches. Both players on a team must rank within the top 250,000 on the overall Power Rankings Leaderboard to participate. Teams where both players rank in the top 500 may skip Round 1 and automatically qualify for Round 2; however, choosing to compete in Round 1 forfeits that automatic qualification. In both Round 1 and Round 2, only a team's first 10 eliminations in each match count toward their score. At the end of Round 1, the top 250 teams in each region will advance to Round 2. Round 2 also features one two-and-a-half-hour session with up to 12 matches, bringing together the teams who advanced from Round 1 and eligible Top 500 teams who skipped it. At the end of the session, the top 40 teams in each region will advance to the Heats. Good luck and have fun!",
+          "flavor_description": "",
+          "highlight_color": "",
+          "long_format_title": "Fortnite Reload Championship Qualifier 1",
+          "pin_earned_text": "Winner!",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fnce-44-10-reload-championship-qualifier1-discovertile-1920x1080-1920x1080-e6e09ee21c67.jpg",
+          "poster_fade_color": "",
+          "primary_color": "977EA5",
+          "schedule_info": "",
+          "secondary_color": "",
+          "shadow_color": "",
+          "short_format_title": "",
+          "square_poster_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-solotexture-800x800-800x800-c6543aeea61d.jpg",
+          "title_color": "",
+          "title_line_1": "Fortnite Reload Championship Qualifier 1",
+          "title_line_2": "Rounds",
+          "tournament_display_id": "s44_reload_championship_rounds",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-grouptexture-1560x1024-1560x1024-23ff54717d31.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "040F1D",
+          "background_right_color": "1E326E",
+          "background_text_color": "161616",
+          "background_title": "",
+          "base_color": "",
+          "details_description": "Heat up your path to the Qualifier Final! The Heats bring together the top 40 teams per region from Round 2. Teams will be seeded across two Heats based on their Round 2 leaderboard placements, with 20 teams competing in each Heat. Each Heat lasts approximately three hours and features up to eight scheduled matches. At the end of each Heat, the top 8 teams will advance directly to the Qualifier Final, while teams finishing 9th through 12th will advance to the Last Chance Qualifier Final. Good luck and have fun!",
+          "flavor_description": "",
+          "highlight_color": "",
+          "long_format_title": "Fortnite Reload Championship Qualifier 1",
+          "pin_earned_text": "Winner!",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fnce-44-10-reload-championship-qualifier1-discovertile-1920x1080-1920x1080-e6e09ee21c67.jpg",
+          "poster_fade_color": "",
+          "primary_color": "977EA5",
+          "schedule_info": "",
+          "secondary_color": "",
+          "shadow_color": "",
+          "short_format_title": "",
+          "square_poster_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-solotexture-800x800-800x800-c6543aeea61d.jpg",
+          "title_color": "",
+          "title_line_1": "Fortnite Reload Championship Qualifier 1",
+          "title_line_2": "Heats",
+          "tournament_display_id": "s44_reload_championship_heats",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-grouptexture-1560x1024-1560x1024-23ff54717d31.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "040F1D",
+          "background_right_color": "1E326E",
+          "background_text_color": "161616",
+          "background_title": "",
+          "base_color": "",
+          "details_description": "Keep your Reload Championship journey alive in the Last Chance Qualifier! LCQ Round 1 is open to teams who competed in Round 1 or Round 2 but have not already advanced to the LCQ Final or the Qualifier Final. Teams will compete in a single two-and-a-half-hour session with up to 12 matches, and only a team's first 10 eliminations in each match count toward their score. After the session concludes, the top 12 teams in each region will advance to the LCQ Final, where they will be joined by 8 teams from the Heats. The LCQ Final features four matches, and only Victory Royales count: the team that earns the Victory Royale in each match will receive 1,000 points and immediately qualify for the Qualifier Final. Once qualified, that team may not compete in any remaining LCQ Final matches. Four spots, four matches — this is your last chance, good luck and have fun!",
+          "flavor_description": "",
+          "highlight_color": "",
+          "long_format_title": "Fortnite Reload Championship Qualifier 1",
+          "pin_earned_text": "Winner!",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fnce-44-10-reload-championship-qualifier1-discovertile-1920x1080-1920x1080-e6e09ee21c67.jpg",
+          "poster_fade_color": "",
+          "primary_color": "977EA5",
+          "schedule_info": "",
+          "secondary_color": "",
+          "shadow_color": "",
+          "short_format_title": "",
+          "square_poster_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-solotexture-800x800-800x800-c6543aeea61d.jpg",
+          "title_color": "",
+          "title_line_1": "Fortnite Reload Championship Qualifier 1",
+          "title_line_2": "Last Chance Qualifier",
+          "tournament_display_id": "s44_reload_championship_lcq",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-grouptexture-1560x1024-1560x1024-23ff54717d31.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "040F1D",
+          "background_right_color": "1E326E",
+          "background_text_color": "161616",
+          "background_title": "",
+          "base_color": "",
+          "details_description": "The road to the Reload Championship comes down to this! The Qualifier Final brings together the best 20 teams in each region: 16 teams from the Heats and 4 teams from the LCQ Final. Teams will compete in one final three-hour session featuring up to eight scheduled matches. At the end of the session, the final leaderboard will determine the top teams in each region and the distribution of cash prizes, split evenly between both players. It all comes down to this — good luck and have fun!",
+          "flavor_description": "",
+          "highlight_color": "",
+          "long_format_title": "Fortnite Reload Championship Qualifier 1",
+          "pin_earned_text": "Winner!",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fnce-44-10-reload-championship-qualifier1-discovertile-1920x1080-1920x1080-e6e09ee21c67.jpg",
+          "poster_fade_color": "",
+          "primary_color": "977EA5",
+          "schedule_info": "",
+          "secondary_color": "",
+          "shadow_color": "",
+          "short_format_title": "",
+          "square_poster_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-solotexture-800x800-800x800-c6543aeea61d.jpg",
+          "title_color": "",
+          "title_line_1": "Fortnite Reload Championship Qualifier 1",
+          "title_line_2": "Qualifier Final ",
+          "tournament_display_id": "s44_reload_championship_final",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-grouptexture-1560x1024-1560x1024-23ff54717d31.jpg"
         },
         {
           "_type": "Tournament Display Info",
