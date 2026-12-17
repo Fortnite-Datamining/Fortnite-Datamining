@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-17
+- **02:58** Item Shop - +29 new (Nike Air Force 1 'Berserker', Enduring Cape, Tootsee, Neva Play, Air Jordan 4 Nigel 'Brick by Brick', +24 more) - -103 removed
+
 ## 2026-12-16
 - **22:51** Jam Tracks, Item Shop, Epic Content Pages - +2 new (Naughty List, Milk N Cookies)
 - **15:45** News, Epic Content Pages - +1 new (Winterfest Returns December 17) - -1 removed
