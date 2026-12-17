@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-17
+- **23:45** Cars, Item Shop, Epic Content Pages
 - **20:19** Epic Content Pages
 - **15:57** BR Cosmetics, Item Shop, News, Epic Content Pages - +15 new (Plastic Patroller, Snow Globe, Birdshot, Snackshot, Toy Trooper, +10 more) - -2 removed
 - **09:23** BR Cosmetics, Jam Tracks, Banners - +2 new (Carol of the Bells, Deck The Wall)
