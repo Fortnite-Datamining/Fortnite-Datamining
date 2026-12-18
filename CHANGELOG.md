@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-18
+- **03:44** Build update: `++Fortnite+Release-44.10-CL-61568780`
+
 ## 2026-12-17
 - **23:45** Cars, Item Shop, Epic Content Pages
 - **20:19** Epic Content Pages

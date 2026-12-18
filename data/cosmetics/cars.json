@@ -33,23 +33,6 @@
       "vehicleId": "VCID_BodyAkumaT1"
     },
     {
-      "added": "2026-12-06T05:16:59Z",
-      "description": "null",
-      "id": "CarBody_AA",
-      "name": "Ace",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Body",
-        "displayValue": "Body",
-        "value": "body"
-      },
-      "vehicleId": "VCID_Body_AA"
-    },
-    {
       "added": "2025-07-01T15:37:27Z",
       "description": "Pure horsepower.",
       "id": "CarBody_Alokin",
@@ -459,6 +442,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -596,14 +590,6 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
-      "series": {
-        "backendValue": "Series_Volkswagen",
-        "colors": [
-          "d02928ff",
-          "191919ff"
-        ],
-        "value": "VOLKSWAGEN SERIES"
-      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -645,6 +631,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -1194,6 +1191,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -1331,6 +1339,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -1457,6 +1476,17 @@
         "displayValue": "Epic",
         "value": "epic"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -1477,6 +1507,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_CarbonLily",
+        "colors": [
+          "0f1826ff",
+          "e4b32aff",
+          "e4b32aff",
+          "e4b32aff",
+          "e4b32aff"
+        ],
+        "value": "HOSHINO SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -1960,6 +2001,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_BandProposal",
+        "colors": [
+          "16181bff",
+          "b7bcc1ff",
+          "b7bcc1ff",
+          "b7bcc1ff",
+          "b7bcc1ff"
+        ],
+        "value": "CMC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2177,6 +2229,27 @@
         "value": "body"
       },
       "vehicleId": "VCID_Body_Pickle"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "I am speed.",
+      "id": "CarBody_Pixie2",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_pixie2/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_pixie2/small.png"
+      },
+      "name": "Team Lightning McQueen",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_Pixie2"
     },
     {
       "added": "2026-03-19T06:29:28Z",
@@ -2642,27 +2715,6 @@
       "vehicleId": "VCID_Body_ScarA"
     },
     {
-      "added": "2026-11-01T23:10:43Z",
-      "description": "null",
-      "id": "CarBody_Scarab",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_scarab/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_scarab/small.png"
-      },
-      "name": "Scarab",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Body",
-        "displayValue": "Body",
-        "value": "body"
-      },
-      "vehicleId": "VCID_Body_Scarab"
-    },
-    {
       "added": "2026-05-14T10:11:56Z",
       "description": "The speedway king.",
       "id": "CarBody_ScarB",
@@ -2758,19 +2810,8 @@
       "name": "Quadra Turbo-R",
       "rarity": {
         "backendValue": "EFortRarity::Epic",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Epic",
+        "value": "epic"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -2877,6 +2918,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_DiamondMustard",
+        "colors": [
+          "c6a24cff",
+          "23262bff",
+          "23262bff",
+          "23262bff",
+          "23262bff"
+        ],
+        "value": "EMK SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2895,20 +2947,8 @@
       "name": "1966 Cadillac Deville",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -2928,20 +2968,8 @@
       "name": "Beskar",
       "rarity": {
         "backendValue": "EFortRarity::Epic",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Epic",
+        "value": "epic"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -2964,6 +2992,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_BandProposal",
+        "colors": [
+          "16181bff",
+          "b7bcc1ff",
+          "b7bcc1ff",
+          "b7bcc1ff",
+          "b7bcc1ff"
+        ],
+        "value": "CMC SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -2984,6 +3023,17 @@
         "backendValue": "EFortRarity::Epic",
         "displayValue": "Epic",
         "value": "epic"
+      },
+      "series": {
+        "backendValue": "Series_RainyHonor",
+        "colors": [
+          "ffffffff",
+          "1c7b77ff",
+          "1c7b77ff",
+          "1c7b77ff",
+          "1c7b77ff"
+        ],
+        "value": "ADVANCIA SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3043,6 +3093,27 @@
         "value": "body"
       },
       "vehicleId": "VCID_Body_StubbyHog"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Bolt to the finish.",
+      "id": "CarBody_SudsWobbly",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_sudswobbly/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_sudswobbly/small.png"
+      },
+      "name": "Colt VT",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_SudsWobbly"
     },
     {
       "added": "2026-03-19T06:29:28Z",
@@ -3185,6 +3256,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -3316,6 +3398,48 @@
       "vehicleId": "VCID_Body_TurtleModem"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Intentional driving.",
+      "id": "CarBody_TwilightEagleT1",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_twilighteaglet1/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_twilighteaglet1/small.png"
+      },
+      "name": "2027 Nissan Skyline",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_TwilightEagleT1"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Intent on victory.",
+      "id": "CarBody_TwilightEagleT2",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_twilighteaglet2/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_twilighteaglet2/small.png"
+      },
+      "name": "2027 Nissan Skyline RLE",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_TwilightEagleT2"
+    },
+    {
       "added": "2025-08-07T08:15:39Z",
       "description": "Double down and roll out.",
       "id": "CarBody_Twinzer",
@@ -3328,6 +3452,17 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "series": {
+        "backendValue": "Series_MirrorLeaf",
+        "colors": [
+          "17181aff",
+          "c4ee00ff",
+          "c4ee00ff",
+          "c4ee00ff",
+          "c4ee00ff"
+        ],
+        "value": "RPM SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3349,13 +3484,6 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "Series_Persona5",
-        "colors": [
-          "d9d921ff"
-        ],
-        "value": "PERSONA 5 SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -3526,6 +3654,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_MirrorLeaf",
+        "colors": [
+          "17181aff",
+          "c4ee00ff",
+          "c4ee00ff",
+          "c4ee00ff",
+          "c4ee00ff"
+        ],
+        "value": "RPM SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -3547,6 +3686,17 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
+      "series": {
+        "backendValue": "Series_GrainyFrog",
+        "colors": [
+          "ece7dcff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff",
+          "b0733fff"
+        ],
+        "value": "AUCLAIR SERIES"
+      },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
         "displayValue": "Body",
@@ -3567,6 +3717,17 @@
         "backendValue": "EFortRarity::Epic",
         "displayValue": "Epic",
         "value": "epic"
+      },
+      "series": {
+        "backendValue": "Series_TidySky",
+        "colors": [
+          "c6a664ff",
+          "571e29ff",
+          "571e29ff",
+          "571e29ff",
+          "571e29ff"
+        ],
+        "value": "MONUMENT SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Body",
@@ -4492,20 +4653,8 @@
       "name": "Puppetmaster",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -5900,19 +6049,8 @@
       "name": "Iron Man",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -5932,19 +6070,8 @@
       "name": "Doctor Doom",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -5964,19 +6091,8 @@
       "name": "War Machine",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -5996,19 +6112,8 @@
       "name": "Pandora's Armor Doom",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -6731,6 +6836,69 @@
       "vehicleId": "VCID_Skin_Carrot_Tape"
     },
     {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Ford Focus RS custom decal.",
+      "id": "CarSkin_CatnapAltoFlames",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltoflames/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltoflames/small.png"
+      },
+      "name": "Flames",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_CatnapAltoFlames"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Ford Focus RS custom decal.",
+      "id": "CarSkin_CatnapAltoLivery01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltolivery01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltolivery01/small.png"
+      },
+      "name": "Beast",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_CatnapAltoLivery01"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Ford Focus RS custom decal.",
+      "id": "CarSkin_CatnapAltoStripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltostripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_catnapaltostripes/small.png"
+      },
+      "name": "Stripes",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_CatnapAltoStripes"
+    },
+    {
       "added": "2026-12-06T05:16:59Z",
       "description": "Ford Focus RS custom decal.",
       "id": "CarSkin_CatnapAltoWisdomFinished01",
@@ -7442,14 +7610,6 @@
         "displayValue": "Common",
         "value": "common"
       },
-      "series": {
-        "backendValue": "Series_Volkswagen",
-        "colors": [
-          "d02928ff",
-          "191919ff"
-        ],
-        "value": "VOLKSWAGEN SERIES"
-      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7470,14 +7630,6 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
-      },
-      "series": {
-        "backendValue": "Series_Volkswagen",
-        "colors": [
-          "d02928ff",
-          "191919ff"
-        ],
-        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -7587,14 +7739,6 @@
         "displayValue": "Common",
         "value": "common"
       },
-      "series": {
-        "backendValue": "Series_Volkswagen",
-        "colors": [
-          "d02928ff",
-          "191919ff"
-        ],
-        "value": "VOLKSWAGEN SERIES"
-      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -7615,14 +7759,6 @@
         "backendValue": "EFortRarity::Common",
         "displayValue": "Common",
         "value": "common"
-      },
-      "series": {
-        "backendValue": "Series_Volkswagen",
-        "colors": [
-          "d02928ff",
-          "191919ff"
-        ],
-        "value": "VOLKSWAGEN SERIES"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -10960,6 +11096,378 @@
       "vehicleId": "VCID_Skin_Hero03"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT101",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict101/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict101/small.png"
+      },
+      "name": "10-94",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT101"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Flames",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1flames/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1flames/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1Flames"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Frosted",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1Frosted"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Huntress",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_HicT1Huntress"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Lightning",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1Lightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Maz",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1maz/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1maz/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1Maz"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1QuadsColor",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1quadscolor/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1quadscolor/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1QuadsColor"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1QuadsSE",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1QuadsSE"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Stripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1stripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1stripes/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_HicT1Stripes"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT1Wings",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1wings/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict1wings/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT1Wings"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT201",
+      "name": "10-94",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT201"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Flames",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Flames"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Frosted",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Frosted"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Huntress",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Huntress"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Lightning",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Lightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Maz",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Maz"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2QuadsColor",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict2quadscolor/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict2quadscolor/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_HicT2QuadsColor"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2QuadsSE",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Decal",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_HicT2QuadsSE"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Stripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict2stripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_hict2stripes/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_HicT2Stripes"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "CarSkin_HicT2Wings",
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_HicT2Wings"
+    },
+    {
       "added": "2025-12-11T10:20:11Z",
       "description": "Magnifique custom decal.",
       "id": "CarSkin_HydeT1Flames",
@@ -11697,20 +12205,8 @@
       "name": "Darth Vader",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -11730,20 +12226,8 @@
       "name": "Darth Maul",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -11763,20 +12247,8 @@
       "name": "Captain Phasma",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -13287,13 +13759,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "Jurassic Jeep® Wrangler custom decal.",
+      "description": "Blank",
       "id": "CarSkin_MapleDefaultA",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_mapledefaulta/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_mapledefaulta/small.png"
       },
-      "name": "Staff Vehicle",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -13308,13 +13780,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "Jurassic Jeep® Wrangler custom decal.",
+      "description": "Blank",
       "id": "CarSkin_MapleDefaultB",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_mapledefaultb/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_mapledefaultb/small.png"
       },
-      "name": "Staff Vehicle - Blue",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -13329,13 +13801,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "Jurassic Jeep® Wrangler custom decal.",
+      "description": "Blank",
       "id": "CarSkin_MapleLivery01",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_maplelivery01/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_maplelivery01/small.png"
       },
-      "name": "Tour Vehicle ",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -14077,20 +14549,8 @@
       "name": "Rubius",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -14533,20 +14993,8 @@
       "name": "General Grievous",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -15429,20 +15877,8 @@
       "name": "Throne of Thorns",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -15462,20 +15898,8 @@
       "name": "Doja Driver",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -15773,20 +16197,8 @@
       "name": "Miku Rider Dark",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -15815,38 +16227,6 @@
         "value": "skin"
       },
       "vehicleId": "VCID_Skin_OctaneAw"
-    },
-    {
-      "added": "2024-08-07T15:13:59Z",
-      "description": "Initial Here.",
-      "id": "CarSkin_OctaneAW2",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octaneaw2/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octaneaw2/small.png"
-      },
-      "name": "A.W.",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "Series_Alan_Walker",
-        "colors": [
-          "57cdddff",
-          "0087ddff",
-          "1644ccff",
-          "162a88ff",
-          "0e1e67ff"
-        ],
-        "value": "ALAN WALKER SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_CarSkin_OctaneAW2"
     },
     {
       "added": "2025-12-11T10:20:11Z",
@@ -15985,20 +16365,8 @@
       "name": "deadmau5 Decade",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -16039,20 +16407,8 @@
       "name": "Stormtrooper",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -16251,102 +16607,6 @@
       "vehicleId": "VCID_Skin_Octane_Ketchup"
     },
     {
-      "added": "2024-09-11T21:13:03Z",
-      "description": "Always on the prowl. Octane custom decal.",
-      "id": "CarSkin_OctaneKitty02",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty02/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty02/small.png"
-      },
-      "name": "Puma RS-X",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "KittySeries",
-        "colors": [
-          "ffffffff",
-          "ffffffff",
-          "ffffffff",
-          "ff0000ff",
-          "ffffffff"
-        ],
-        "value": "PUMA Series"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneKitty02"
-    },
-    {
-      "added": "2024-09-11T21:13:03Z",
-      "description": "Break through your limits. Octane custom decal.",
-      "id": "CarSkin_OctaneKitty03",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty03/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty03/small.png"
-      },
-      "name": "PUMA High-Octane",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "KittySeries",
-        "colors": [
-          "ffffffff",
-          "ffffffff",
-          "ffffffff",
-          "ff0000ff",
-          "ffffffff"
-        ],
-        "value": "PUMA Series"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneKitty03"
-    },
-    {
-      "added": "2024-09-11T21:13:03Z",
-      "description": "Supple and speedy. Octane custom decal.",
-      "id": "CarSkin_OctaneKitty04",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty04/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanekitty04/small.png"
-      },
-      "name": "PUMA Palermo",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "KittySeries",
-        "colors": [
-          "ffffffff",
-          "ffffffff",
-          "ffffffff",
-          "ff0000ff",
-          "ffffffff"
-        ],
-        "value": "PUMA Series"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneKitty04"
-    },
-    {
       "added": "2024-05-04T07:14:10Z",
       "description": "Sith approved.",
       "id": "CarSkin_OctaneLava",
@@ -16357,20 +16617,8 @@
       "name": "Darth Maul",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -16527,80 +16775,6 @@
       "vehicleId": "VCID_CarSkin_OctaneModernArtGraffiti02"
     },
     {
-      "added": "2024-09-17T08:30:11Z",
-      "description": "He's just a moth, man. Octane custom decal.",
-      "id": "CarSkin_OctaneMothman",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanemothman/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanemothman/small.png"
-      },
-      "name": "Mothman",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneMothman"
-    },
-    {
-      "added": "2024-07-29T22:20:20Z",
-      "description": "It may be super, but it's no hero. Octane custom decal.",
-      "id": "CarSkin_OctaneMurk",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanemurk/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanemurk/small.png"
-      },
-      "name": "Merc with a Motor",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneMurk"
-    },
-    {
-      "added": "2024-09-17T08:30:11Z",
-      "description": "He's watching you... Octane custom decal.",
-      "id": "CarSkin_OctaneNailsdid",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanenailsdid/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanenailsdid/small.png"
-      },
-      "name": "Longclaw",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneNailsdid"
-    },
-    {
       "added": "2025-01-31T14:24:26Z",
       "description": "The Aura of Victory. Octane custom decal.",
       "id": "CarSkin_OctaneNeon",
@@ -16701,20 +16875,8 @@
       "name": "Anakin's Podracer",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -16722,27 +16884,6 @@
         "value": "skin"
       },
       "vehicleId": "VCID_CarSkin_OctanePod"
-    },
-    {
-      "added": "2024-09-11T21:13:03Z",
-      "description": "Can't outrun the reaper. Octane custom decal.",
-      "id": "CarSkin_OctaneReaper",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanereaper/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanereaper/small.png"
-      },
-      "name": "Reaper",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Uncommon",
-        "value": "uncommon"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneReaper"
     },
     {
       "added": "2026-11-01T23:10:43Z",
@@ -17875,134 +18016,6 @@
       "vehicleId": "VCID_SkinOctaneSphereGulp48"
     },
     {
-      "added": "2024-10-18T16:01:34Z",
-      "description": "Don't tell me how to drive. Octane custom decal.",
-      "id": "CarSkin_OctaneSticky01",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky01/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky01/small.png"
-      },
-      "name": "Spider-Punk",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneSticky01"
-    },
-    {
-      "added": "2024-10-18T16:01:34Z",
-      "description": "Speedy Spidey. Octane custom decal.",
-      "id": "CarSkin_OctaneSticky02",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky02/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky02/small.png"
-      },
-      "name": "Classic Spider-Man",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneSticky02"
-    },
-    {
-      "added": "2024-10-18T16:01:34Z",
-      "description": "Who's next? Octane custom decal.",
-      "id": "CarSkin_OctaneSticky03",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky03/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky03/small.png"
-      },
-      "name": "Scarlet Spider",
-      "rarity": {
-        "backendValue": "EFortRarity::Common",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneSticky03"
-    },
-    {
-      "added": "2024-10-18T16:01:34Z",
-      "description": "Find your own destiny. Octane custom decal.",
-      "id": "CarSkin_OctaneSticky04",
-      "images": {
-        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky04/large.png",
-        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanesticky04/small.png"
-      },
-      "name": "Spider-Gwen",
-      "rarity": {
-        "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "MARVEL SERIES",
-        "value": "marvel"
-      },
-      "series": {
-        "backendValue": "MarvelSeries",
-        "colors": [
-          "ed1c24ff",
-          "d60203ff",
-          "b30102ff",
-          "610709ff",
-          "280102ff"
-        ],
-        "value": "MARVEL SERIES"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Skin",
-        "displayValue": "Skin",
-        "value": "skin"
-      },
-      "vehicleId": "VCID_Skin_OctaneSticky04"
-    },
-    {
       "added": "2026-10-23T20:29:33Z",
       "description": "Octane custom decal.",
       "id": "CarSkin_OctaneSunsetEffigy01",
@@ -18574,6 +18587,48 @@
       "vehicleId": "VCID_Skin_OctaneValkyrie"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Octane custom decal.",
+      "id": "CarSkin_OctaneWisdomFinished01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanewisdomfinished01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanewisdomfinished01/small.png"
+      },
+      "name": "hololive: Usada Pekora",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_OctaneWisdomFinished01"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Octane custom decal.",
+      "id": "CarSkin_OctaneWisdomFinished02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanewisdomfinished02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_octanewisdomfinished02/small.png"
+      },
+      "name": "hololive: Shirakami Fubuki",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_OctaneWisdomFinished02"
+    },
+    {
       "added": "2025-07-15T08:17:19Z",
       "description": "No shades of gray. Octane custom decal.",
       "id": "CarSkin_OctaneWubRecolor",
@@ -19074,6 +19129,69 @@
         "value": "skin"
       },
       "vehicleId": "VCID_Skin_PickleWings"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Team Lightning McQueen custom decal.",
+      "id": "CarSkin_Pixie2Cruisin",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2cruisin/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2cruisin/small.png"
+      },
+      "name": "Cruisin'",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_Pixie2Cruisin"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Team Lightning McQueen custom decal.",
+      "id": "CarSkin_Pixie2Dino",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2dino/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2dino/small.png"
+      },
+      "name": "Dinoco",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_Pixie2Dino"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Team Lightning McQueen custom decal.",
+      "id": "CarSkin_Pixie2Rust",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2rust/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_pixie2rust/small.png"
+      },
+      "name": "Rust-eze",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_Pixie2Rust"
     },
     {
       "added": "2024-05-03T08:00:00Z",
@@ -19712,19 +19830,8 @@
       "name": "Shirai Ryu Wrapped",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -19744,19 +19851,8 @@
       "name": "Lin Kuei Wrapped",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -20361,17 +20457,6 @@
         "displayValue": "Uncommon",
         "value": "uncommon"
       },
-      "series": {
-        "backendValue": "KittySeries",
-        "colors": [
-          "ffffffff",
-          "ffffffff",
-          "ffffffff",
-          "ff0000ff",
-          "ffffffff"
-        ],
-        "value": "PUMA Series"
-      },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
         "displayValue": "Skin",
@@ -20392,17 +20477,6 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
-      },
-      "series": {
-        "backendValue": "KittySeries",
-        "colors": [
-          "ffffffff",
-          "ffffffff",
-          "ffffffff",
-          "ff0000ff",
-          "ffffffff"
-        ],
-        "value": "PUMA Series"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -20796,20 +20870,8 @@
       "name": "deadmau5 Phase",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -20829,20 +20891,8 @@
       "name": "deadmau5 Blaze",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22624,19 +22674,8 @@
       "name": "Flames",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22656,19 +22695,8 @@
       "name": "Lightning",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22688,19 +22716,8 @@
       "name": "V-Tech",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22720,19 +22737,8 @@
       "name": "Red Raijin",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22752,19 +22758,8 @@
       "name": "Green Raijin",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22784,19 +22779,8 @@
       "name": "Stripes",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -22816,19 +22800,8 @@
       "name": "Wings",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Gaming Legends Series",
-        "value": "gaminglegends"
-      },
-      "series": {
-        "backendValue": "PlatformSeries",
-        "colors": [
-          "8078ffff",
-          "5328d6ff",
-          "3e1398ff",
-          "28085fff",
-          "0d0027ff"
-        ],
-        "value": "Gaming Legends Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23395,20 +23368,8 @@
       "name": "Snoop Wrapped",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23428,20 +23389,8 @@
       "name": "White Pinstripe",
       "rarity": {
         "backendValue": "EFortRarity::Common",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Common",
+        "value": "common"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23461,20 +23410,8 @@
       "name": "Blue Pinstripe",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23494,20 +23431,8 @@
       "name": "LBC '93",
       "rarity": {
         "backendValue": "EFortRarity::Common",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Common",
+        "value": "common"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23559,20 +23484,8 @@
       "name": "Puppetmaster",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23622,20 +23535,8 @@
       "name": "Beskar",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23655,20 +23556,8 @@
       "name": "Boba Fett",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23688,20 +23577,8 @@
       "name": "Bo-Katan Kryze",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23721,20 +23598,8 @@
       "name": "The Armorer",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -23754,20 +23619,8 @@
       "name": "Sabine Wren",
       "rarity": {
         "backendValue": "EFortRarity::Rare",
-        "displayValue": "Star Wars Series",
-        "value": "starwars"
-      },
-      "series": {
-        "backendValue": "ColumbusSeries",
-        "colors": [
-          "ffd800ff",
-          "2555b2ff",
-          "0a1833ff",
-          "040a14ff",
-          "050500ff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
-        "value": "Star Wars Series"
+        "displayValue": "Rare",
+        "value": "rare"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -24060,20 +23913,8 @@
       "name": "Miku Rider Beam",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -24093,20 +23934,8 @@
       "name": "Miku Rider Lite",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -24126,20 +23955,8 @@
       "name": "Nick Eh 30",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
-        "displayValue": "Icon Series",
-        "value": "icon"
-      },
-      "series": {
-        "backendValue": "CreatorCollabSeries",
-        "colors": [
-          "5cf2f3ff",
-          "2bc9caff",
-          "004c71ff",
-          "025253ff",
-          "000f2bff"
-        ],
-        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
-        "value": "Icon Series"
+        "displayValue": "Uncommon",
+        "value": "uncommon"
       },
       "type": {
         "backendValue": "VehicleCosmetics_Skin",
@@ -24394,6 +24211,132 @@
         "value": "skin"
       },
       "vehicleId": "VCID_Skin_StubbyHogWings"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyFlames",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblyflames/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblyflames/small.png"
+      },
+      "name": "Flames",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyFlames"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyLightning",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylightning/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylightning/small.png"
+      },
+      "name": "Lightning",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyLightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyLivery01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylivery01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylivery01/small.png"
+      },
+      "name": "Cherry Bomb",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyLivery01"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyLivery02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylivery02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblylivery02/small.png"
+      },
+      "name": "Tribe Vibe",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyLivery02"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyStripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblystripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblystripes/small.png"
+      },
+      "name": "Stripes",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyStripes"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Colt VT custom decal.",
+      "id": "CarSkin_SudsWobblyWings",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblywings/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_sudswobblywings/small.png"
+      },
+      "name": "Wings",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_SudsWobblyWings"
     },
     {
       "added": "2026-03-19T06:29:28Z",
@@ -25962,6 +25905,426 @@
         "value": "skin"
       },
       "vehicleId": "VCID_Skin_TurtleModemWings"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Flames",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1flames/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1flames/small.png"
+      },
+      "name": "Flames",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Flames"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Lightning",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1lightning/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1lightning/small.png"
+      },
+      "name": "Lightning",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Lightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery01/small.png"
+      },
+      "name": "Speckled Crimson",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery01"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery02/small.png"
+      },
+      "name": "Pitch Legend",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery02"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery03",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery03/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery03/small.png"
+      },
+      "name": "LB Super Silhouette",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery03"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery04",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery04/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery04/small.png"
+      },
+      "name": "Cloud White",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery04"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery05",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery05/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery05/small.png"
+      },
+      "name": "Sparkling Silver",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery05"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Livery06",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery06/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1livery06/small.png"
+      },
+      "name": "Super Clear Red",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Livery06"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Stripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1stripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1stripes/small.png"
+      },
+      "name": "Stripes",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Stripes"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline custom decal.",
+      "id": "CarSkin_TwilightEagleT1Wings",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1wings/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet1wings/small.png"
+      },
+      "name": "Wings",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT1Wings"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Flames",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2flames/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2flames/small.png"
+      },
+      "name": "Flames",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Flames"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Lightning",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2lightning/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2lightning/small.png"
+      },
+      "name": "Lightning",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Lightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery01/small.png"
+      },
+      "name": "Speckled Crimson",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery01"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery02/small.png"
+      },
+      "name": "Pitch Legend",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery02"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery03",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery03/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery03/small.png"
+      },
+      "name": "LB Super Silhouette",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery03"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery04",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery04/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery04/small.png"
+      },
+      "name": "Cloud White",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery04"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery05",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery05/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery05/small.png"
+      },
+      "name": "Sparkling Silver",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery05"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Livery06",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery06/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2livery06/small.png"
+      },
+      "name": "Super Clear Red",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Livery06"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Stripes",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2stripes/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2stripes/small.png"
+      },
+      "name": "Stripes",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Stripes"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "2027 Nissan Skyline RLE custom decal.",
+      "id": "CarSkin_TwilightEagleT2Wings",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2wings/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_twilighteaglet2wings/small.png"
+      },
+      "name": "Wings",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_CarSkin_TwilightEagleT2Wings"
     },
     {
       "added": "2025-08-07T08:15:39Z",
@@ -28882,6 +29245,27 @@
       "vehicleId": "VCID_Booster_Fallingstar"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Ever expanding speed.",
+      "id": "ID_Booster_FancyPrism",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_booster_fancyprism/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_booster_fancyprism/small.png"
+      },
+      "name": "Infinite Glory",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_FancyPrism"
+    },
+    {
       "added": "2026-12-06T05:16:59Z",
       "description": "null",
       "id": "ID_Booster_FiberTier1",
@@ -31392,6 +31776,27 @@
       "vehicleId": "VCID_Booster_Sticky02"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Perfectly Popped.",
+      "id": "ID_Booster_StreetArt",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_booster_streetart/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_booster_streetart/small.png"
+      },
+      "name": "Pop Dot",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_StreetArt"
+    },
+    {
       "added": "2024-06-22T08:19:52Z",
       "description": "Gone in a flash.",
       "id": "ID_Booster_Stylized",
@@ -31432,6 +31837,27 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_StylizedFlame"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "A rare phenomenon.",
+      "id": "ID_Booster_StylizedLightning",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_booster_stylizedlightning/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_booster_stylizedlightning/small.png"
+      },
+      "name": "Ball Lightning",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_StylizedLightning"
     },
     {
       "added": "2025-11-02T20:02:48Z",
@@ -31778,6 +32204,27 @@
         "value": "booster"
       },
       "vehicleId": "VCID_Booster_Xenosplash"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Scramble the competition.",
+      "id": "ID_Booster_Yolk",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_booster_yolk/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_booster_yolk/small.png"
+      },
+      "name": "Eggshaust",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Booster",
+        "displayValue": "Turbo",
+        "value": "booster"
+      },
+      "vehicleId": "VCID_Booster_Yolk"
     },
     {
       "added": "2024-03-26T08:28:40Z",
@@ -32404,6 +32851,48 @@
       "vehicleId": "VCID_DriftTrail_EvilOrnament"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Smells like burning. And victory.",
+      "id": "ID_DriftTrail_FilmApocalypseA",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_filmapocalypsea/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_filmapocalypsea/small.png"
+      },
+      "name": "Smokin'",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_DriftTrail",
+        "displayValue": "Trail",
+        "value": "drifttrail"
+      },
+      "vehicleId": "VCID_DriftTrail_FilmApocalypseA"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Plasmatic!",
+      "id": "ID_DriftTrail_FilmApocalypseB",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_filmapocalypseb/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_filmapocalypseb/small.png"
+      },
+      "name": "Plasma Plume",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_DriftTrail",
+        "displayValue": "Trail",
+        "value": "drifttrail"
+      },
+      "vehicleId": "VCID_DriftTrail_FilmApocalypseB"
+    },
+    {
       "added": "2025-01-31T14:24:26Z",
       "description": "Jarred locally at the source.",
       "id": "ID_DriftTrail_Fireflies",
@@ -32940,6 +33429,27 @@
         "value": "drifttrail"
       },
       "vehicleId": "VCID_DriftTrail_Lightning"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "You've sheen it here first.",
+      "id": "ID_DriftTrail_LightSheen",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_lightsheen/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_lightsheen/small.png"
+      },
+      "name": "Sheenery",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_DriftTrail",
+        "displayValue": "Trail",
+        "value": "drifttrail"
+      },
+      "vehicleId": "VCID_DriftTrail_LightSheen"
     },
     {
       "added": "2025-12-20T00:00:00Z",
@@ -34030,6 +34540,27 @@
         "value": "drifttrail"
       },
       "vehicleId": "VCID_DriftTrail_Techno"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Link to victory.",
+      "id": "ID_DriftTrail_TechnoDreamC",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_technodreamc/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/id_drifttrail_technodreamc/small.png"
+      },
+      "name": "Dreamlink",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_DriftTrail",
+        "displayValue": "Trail",
+        "value": "drifttrail"
+      },
+      "vehicleId": "VCID_DriftTrail_TechnoDreamC"
     },
     {
       "added": "2026-09-17T16:17:14Z",
@@ -38814,6 +39345,27 @@
       "vehicleId": "VCID_Wheel_HellfireSE"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Blank",
+      "id": "Wheel_HIC",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_hic/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_hic/small.png"
+      },
+      "name": "Blank",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_HIC"
+    },
+    {
       "added": "2025-09-18T13:07:46Z",
       "description": "Only one can win...",
       "id": "Wheel_Holok",
@@ -39485,6 +40037,27 @@
       "vehicleId": "VCID_Wheel_Macht01"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Custom Wheel.",
+      "id": "Wheel_Mage",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_mage/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_mage/small.png"
+      },
+      "name": "Dragonscale",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Mage"
+    },
+    {
       "added": "2025-04-23T09:13:26Z",
       "description": "Set the standards, break the records.",
       "id": "Wheel_Magnet",
@@ -39571,13 +40144,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "The red stripe stops the triceratops from charging. ",
+      "description": "Blank",
       "id": "Wheel_Maple",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_maple/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_maple/small.png"
       },
-      "name": "Jurassic Jeep® Wrangler",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -39592,13 +40165,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": " Enjoy your tour!",
+      "description": "Blank",
       "id": "Wheel_MapleB",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_mapleb/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_mapleb/small.png"
       },
-      "name": "Jurassic Jeep® Wrangler - Tour",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -39613,13 +40186,13 @@
     },
     {
       "added": "2026-11-17T14:00:46Z",
-      "description": "Triceratops repellant.",
+      "description": "Blank",
       "id": "Wheel_MapleRed",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_maplered/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_maplered/small.png"
       },
-      "name": "Jurassic Jeep® Wrangler - Staff",
+      "name": "Blank",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -40422,6 +40995,69 @@
       "vehicleId": "VCID_Wheel_PixelPizza"
     },
     {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Sponsored by Lightyear.",
+      "id": "Wheel_Pixie",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixie/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixie/small.png"
+      },
+      "name": "Lightyear Racing",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Pixie"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Sponsored by Dinoco.",
+      "id": "Wheel_PixieB",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixieb/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixieb/small.png"
+      },
+      "name": "Lightyear Dinoco",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_PixieB"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Timeless.",
+      "id": "Wheel_PixieCruisin",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixiecruisin/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_pixiecruisin/small.png"
+      },
+      "name": "Lightyear Whitewall",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_PixieCruisin"
+    },
+    {
       "added": "2026-06-15T18:22:53Z",
       "description": "Slice the competition.",
       "id": "Wheel_Pointy",
@@ -40706,23 +41342,6 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_Rapar"
-    },
-    {
-      "added": "2026-08-21T15:01:57Z",
-      "description": "Custom Wheel.",
-      "id": "Wheel_Remo",
-      "name": "Zadeh S3",
-      "rarity": {
-        "backendValue": "EFortRarity::Common",
-        "displayValue": "Common",
-        "value": "common"
-      },
-      "type": {
-        "backendValue": "VehicleCosmetics_Wheel",
-        "displayValue": "Wheel",
-        "value": "wheel"
-      },
-      "vehicleId": "VCID_Wheel_Remo"
     },
     {
       "added": "2026-10-03T13:00:46Z",
@@ -42084,6 +42703,27 @@
       "vehicleId": "VCID_Wheel_RL1993"
     },
     {
+      "added": "2026-06-06T03:03:15Z",
+      "description": "Move it or lose it.",
+      "id": "Wheel_RL200",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl200/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl200/small.png"
+      },
+      "name": "Earth Mover",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_RL200"
+    },
+    {
       "added": "2025-09-18T13:07:46Z",
       "description": "Take the wheel.",
       "id": "Wheel_RL205",
@@ -42126,6 +42766,27 @@
       "vehicleId": "VCID_Wheel_RL206Steely"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "So sweet it's vile.",
+      "id": "Wheel_RL208",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl208/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl208/small.png"
+      },
+      "name": "Neon Vial",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_RL208"
+    },
+    {
       "added": "2026-03-19T06:29:28Z",
       "description": "Excruciatingly perfect.",
       "id": "Wheel_RL209",
@@ -42154,7 +42815,7 @@
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl209se/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl209se/small.png"
       },
-      "name": "Chromium",
+      "name": "Meticulous: Crystallized",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -42379,13 +43040,13 @@
     },
     {
       "added": "2026-03-19T06:29:28Z",
-      "description": "Wheel_RL246 description",
+      "description": "Experimental design.",
       "id": "Wheel_RL246",
       "images": {
         "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl246/large.png",
         "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl246/small.png"
       },
-      "name": "Wheel_RL246",
+      "name": "Alpha Structure",
       "rarity": {
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
@@ -42607,6 +43268,27 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_RL264"
+    },
+    {
+      "added": "2026-06-06T03:03:15Z",
+      "description": "Designed for distance.",
+      "id": "Wheel_RL269",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl269/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_rl269/small.png"
+      },
+      "name": "Hex Lattice",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_RL269"
     },
     {
       "added": "2026-03-19T06:29:28Z",
@@ -43427,6 +44109,48 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_S19RLRocketPass02"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "GET LOUD!",
+      "id": "Wheel_S23Wheel5",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_s23wheel5/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_s23wheel5/small.png"
+      },
+      "name": "Sonic Sub",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_S23Wheel5"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Drive into eternity.",
+      "id": "Wheel_S23Wheel5SE",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_s23wheel5se/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_s23wheel5se/small.png"
+      },
+      "name": "Sonic Sub: Remixed",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_S23Wheel5SE"
     },
     {
       "added": "2026-09-25T17:16:57Z",
@@ -44507,6 +45231,48 @@
       "vehicleId": "VCID_Wheel_Sport67"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Spin it and stun 'em.",
+      "id": "Wheel_Sport72",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport72/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport72/small.png"
+      },
+      "name": "Stunner",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport72"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Stay on their radar.",
+      "id": "Wheel_Sport72SE",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport72se/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport72se/small.png"
+      },
+      "name": "Stunner: Inverted",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport72SE"
+    },
+    {
       "added": "2026-02-19T09:26:27Z",
       "description": "Meticulous design. Udeniable edge.",
       "id": "Wheel_Sport73",
@@ -44526,6 +45292,48 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_Sport73"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Dynamic dominance.",
+      "id": "Wheel_Sport74",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport74/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport74/small.png"
+      },
+      "name": "Matrix Glider",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport74"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "Dominance in the dark.",
+      "id": "Wheel_Sport74SE",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport74se/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport74se/small.png"
+      },
+      "name": "Matrix Glider: Inverted",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport74SE"
     },
     {
       "added": "2026-09-25T17:16:57Z",
@@ -44568,6 +45376,48 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_Sport76SE"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "The first word in the last line of defense.",
+      "id": "Wheel_Sport77",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport77/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport77/small.png"
+      },
+      "name": "Pilot Vanguard",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport77"
+    },
+    {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "A new generation of defense.",
+      "id": "Wheel_Sport77SE",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport77se/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_sport77se/small.png"
+      },
+      "name": "Pilot Vanguard: Inverted",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_Sport77SE"
     },
     {
       "added": "2026-09-25T17:16:57Z",
@@ -45632,6 +46482,27 @@
       "vehicleId": "VCID_Wheel_TurtleModem01"
     },
     {
+      "added": "2026-12-18T00:57:50Z",
+      "description": "One with the driver's intent.",
+      "id": "Wheel_TwilightEagle",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_twilighteagle/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_twilighteagle/small.png"
+      },
+      "name": "2027 Nissan Skyline",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_TwilightEagle"
+    },
+    {
       "added": "2025-02-21T12:16:05Z",
       "description": "Twista warning is now in effect.",
       "id": "Wheel_Twist",
@@ -45861,6 +46732,27 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_Wedding"
+    },
+    {
+      "added": "2026-12-18T00:00:00Z",
+      "description": "Transcend Dimensions.",
+      "id": "Wheel_WisdomFinished01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_wisdomfinished01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_wisdomfinished01/small.png"
+      },
+      "name": "hololive",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_WisdomFinished01"
     },
     {
       "added": "2024-12-10T09:32:37Z",
