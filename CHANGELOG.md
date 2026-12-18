@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-18
+- **16:25** BR Cosmetics, Item Shop, News - +1 new (Double XP and Infinite Hours) - -1 removed
 - **03:44** Build update: `++Fortnite+Release-44.10-CL-61568780`
 
 ## 2026-12-17
