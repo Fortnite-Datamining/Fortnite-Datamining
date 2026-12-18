@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-18
+- **20:42** BR Cosmetics, AES Keys, Epic Content Pages - +7 new (Chip Griffin, Classic Peter Griffin, Glenn Quagmire, Hurt Knee, Giggity-Giggity-Goo!, +2 more)
 - **16:25** BR Cosmetics, Item Shop, News - +1 new (Double XP and Infinite Hours) - -1 removed
 - **03:44** Build update: `++Fortnite+Release-44.10-CL-61568780`
 

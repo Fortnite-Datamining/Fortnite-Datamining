@@ -2001,9 +2001,23 @@
     "_templateName": "FortniteGameMOTD",
     "_title": "emergencynoticev2",
     "emergencynotices": {
-      "_type": "Emergency Notices"
+      "_type": "Emergency Notices",
+      "emergencynotices": [
+        {
+          "_type": "CommonUI Emergency Notice Base",
+          "body": "We have added 2 extra matches for the Duos ZB Reload Cash Cup Finals in ME. Games 1 and 2 will be voided once the tournament ends.",
+          "hidden": false,
+          "playlists": [
+            "Playlist_ShowdownTournament_RE_PiperBootNoBuildDuos_PBM"
+          ],
+          "regions": [
+            "ME"
+          ],
+          "title": "Duos ZB Reload Cash Cup Finals in ME"
+        }
+      ]
     },
-    "lastModified": "2026-12-17T11:36:59.764Z"
+    "lastModified": "2026-12-18T17:24:53.132Z"
   },
   "eventscreens": {
     "_activeDate": "2024-04-12T12:20:00.000Z",
@@ -2291,7 +2305,7 @@
     },
     "lastModified": "2018-11-07T06:37:42.201Z"
   },
-  "lastModified": "2026-12-18T00:19:18.704Z",
+  "lastModified": "2026-12-18T19:27:48.593Z",
   "leaderboardinformation": {
     "_activeDate": "2025-10-12T06:01:00.000Z",
     "_locale": "en-US",
@@ -4879,7 +4893,7 @@
     "_noIndex": false,
     "_templateName": "LockerSearchableStringHotfixTemplate",
     "_title": "lockersearchablestringshotfix",
-    "lastModified": "2026-12-09T21:49:29.237Z",
+    "lastModified": "2026-12-18T19:27:48.593Z",
     "lockerDataRoot": {
       "_type": "MP Locker Searchable String Hotfixes - Data Root",
       "searchableStringHotfixes": [
@@ -9379,6 +9393,248 @@
               "_type": "MP Locker - Tag Action",
               "action": "Add",
               "string": "winter"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaCharacter:character_blowwire",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "JunoCharacterOverride:jido_character_blowwire",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaPickaxe:pickaxe_blowwire",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaGlider:glider_blowwire",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaItemWrap:wrap_blowwire",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksBass:sparks_bass_almondsplash",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaBackpack:backpack_almondsplash_bass",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaPickaxe:pickaxe_almondsplash_bass",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksGuitar:sparks_guitar_icewater",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winter"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaBackpack:backpack_icewater_guitar",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winter"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksGuitar:sparks_rainbowhouse_guitar",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaBackpack:backpack_rainbowhouse_guitar",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaPickaxe:pickaxe_rainbowhouse_guitar",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaGlider:glider_rosychuckle",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaCharacter:character_rosychuckle",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "AthenaItemWrap:wrap_greenlobster",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_437",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_728",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_1025",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_1005",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_999",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
+            }
+          ]
+        },
+        {
+          "_type": "MP Locker - Searchable String Hotfix",
+          "itemTemplateID": "SparksSong:sid_placeholder_1003",
+          "stringActions": [
+            {
+              "_type": "MP Locker - Tag Action",
+              "action": "Add",
+              "string": "winterfest"
             }
           ]
         }
@@ -70277,6 +70533,51 @@
           "title_line_2": "",
           "tournament_display_id": "s44_chani_mobile",
           "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-grouptexture-1560x1024-1560x1024-b97e018defa9.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "20283D",
+          "background_right_color": "5F5B7F",
+          "background_text_color": "161616",
+          "details_description": "Ho ho hold on tight, the holidays are here! Squad up with two friends and drop into the Santa Peter Cup Battle Royale for a chance to earn exclusive Santa Peter cosmetic rewards. Play up to 11 matches and climb the leaderboard: top teams in each region will earn the top cosmetic rewards (top 350 in EU; top 240 in NAE; top 60 in BR and NAW; top 30 in OCE, ASIA, ME). Score at least 8 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Santa Peter Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-anchovy-discovertile-1920x1080-1920x1080-86cdbc89a671.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-solotexture-800x800-800x800-3cd8b23a2229.jpg",
+          "title_line_1": "Santa Peter Cup",
+          "title_line_2": "Battle Royale",
+          "tournament_display_id": "s44_santa_peter_br",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-grouptexture-1560x1024-1560x1024-c30c609f07bf.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "20283D",
+          "background_right_color": "5F5B7F",
+          "background_text_color": "161616",
+          "details_description": "Mobile players, holiday cheer is on the way! Drop into the Santa Peter Mobile Cup, a tournament played with touch-only controls, for a chance to earn exclusive Santa Peter cosmetic rewards. Play up to 8 matches and climb the leaderboard: top players in each region will earn the top cosmetic rewards (top 200 in EU; top 150 in NAE; top 30 in BR, NAW, OCE, ASIA, ME). Score at least 5 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Santa Peter Mobile Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-anchovy-mobile-discovertile-1920x1080-1920x1080-b7f42cdf838d.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-solotexture-800x800-800x800-3cd8b23a2229.jpg",
+          "title_line_1": "Santa Peter Mobile Cup",
+          "title_line_2": "",
+          "tournament_display_id": "s44_santa_peter_mobile",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-grouptexture-1560x1024-1560x1024-c30c609f07bf.jpg"
+        },
+        {
+          "_type": "Tournament Display Info",
+          "background_left_color": "20283D",
+          "background_right_color": "5F5B7F",
+          "background_text_color": "161616",
+          "details_description": "Ho ho hold on tight, the holidays are here! Squad up with two friends and drop into the Santa Peter Cup Zero Build for a chance to earn exclusive Santa Peter cosmetic rewards. Play up to 11 matches and climb the leaderboard: top teams in each region will earn the top cosmetic rewards (top 350 in EU; top 240 in NAE; top 60 in BR and NAW; top 30 in OCE, ASIA, ME). Score at least 8 points to earn a bonus cosmetic reward. Good luck and have fun!",
+          "long_format_title": "Santa Peter Cup",
+          "playlist_tile_image": "https://cdn2.unrealengine.com/en-fneco-44-10-anchovy-zb-discovertile-1920x1080-1920x1080-d7ab09d7ce5f.jpg",
+          "primary_color": "977EA5",
+          "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-solotexture-800x800-800x800-3cd8b23a2229.jpg",
+          "title_line_1": "Santa Peter Cup",
+          "title_line_2": "Zero Build",
+          "tournament_display_id": "s44_santa_peter_zb",
+          "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-anchovy-competetab-grouptexture-1560x1024-1560x1024-c30c609f07bf.jpg"
         },
         {
           "_type": "Tournament Display Info",

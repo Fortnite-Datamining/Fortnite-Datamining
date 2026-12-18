@@ -31131,6 +31131,39 @@
       ]
     },
     {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Vestigial hero.",
+      "dynamicPakId": "1021",
+      "id": "Backpack_IslandDepth",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_islanddepth/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_islanddepth/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_islanddepth/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Chip Griffin",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
       "added": "2025-11-29T20:57:37Z",
       "description": "Chic and lethal.",
       "id": "Backpack_IvoryBrite",
@@ -159257,6 +159290,61 @@
       ]
     },
     {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Hehehehehehe...",
+      "dynamicPakId": "1021",
+      "id": "Character_IslandDepth",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.Special.XLarge",
+        "Cosmetics.MetaTags.Special.BodySwap.Full"
+      ],
+      "name": "Classic Peter Griffin",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      },
+      "variants": [
+        {
+          "channel": "Parts",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/variants/parts/stage1.png",
+              "name": "Classic Peter Griffin",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_islanddepth/variants/parts/stage2.png",
+              "name": "Santa Peter",
+              "tag": "Stage2"
+            }
+          ],
+          "type": "Style"
+        }
+      ]
+    },
+    {
       "added": "2025-11-29T20:57:37Z",
       "description": "Wear the skull in style.",
       "id": "Character_IvoryBrite",
@@ -216815,6 +216903,39 @@
         "backendValue": "CrystalClown",
         "text": "Part of the Reanimal set.",
         "value": "Reanimal"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Giggity!",
+      "dynamicPakId": "1021",
+      "id": "Character_WhistleSlogan",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_whistleslogan/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_whistleslogan/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_whistleslogan/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Glenn Quagmire",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
       },
       "type": {
         "backendValue": "AthenaCharacter",
@@ -359746,6 +359867,38 @@
       }
     },
     {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Sssss... Ahh...",
+      "dynamicPakId": "1021",
+      "id": "EID_IslandDepth",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_islanddepth/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_islanddepth/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Hurt Knee",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
       "added": "2025-12-01T00:00:00Z",
       "description": "Go ahead. Try to knock me out.",
       "id": "EID_Isolate",
@@ -395270,6 +395423,38 @@
       }
     },
     {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "You like what you see.",
+      "dynamicPakId": "1021",
+      "id": "EID_WhistleSlogan",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_whistleslogan/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_whistleslogan/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Giggity-Giggity-Goo!",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
       "added": "2019-11-20T12:49:41Z",
       "description": "Never stop wigglin'.",
       "id": "EID_Wiggle",
@@ -418178,6 +418363,37 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1021",
+      "id": "Emoticon_IslandDepthBreath",
+      "images": {
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_islanddepthbreath/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Cheerful Chip",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
       },
       "type": {
         "backendValue": "AthenaEmoji",
@@ -562286,6 +562502,39 @@
           "type": "Style"
         }
       ]
+    },
+    {
+      "added": "2026-12-18T17:00:54Z",
+      "description": "Ha-haa!",
+      "dynamicPakId": "1021",
+      "id": "Pickaxe_IslandDepth",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_islanddepth/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_islanddepth/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_islanddepth/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "The Ostrich",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
     },
     {
       "added": "2025-11-29T20:57:37Z",
