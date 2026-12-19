@@ -69616,6 +69616,39 @@
       }
     },
     {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "Quagmire's purebred persian plush.",
+      "dynamicPakId": "1019",
+      "id": "Backpack_WhistleSlogan",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_whistleslogan/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_whistleslogan/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_whistleslogan/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Principessa Plushie",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
       "added": "2024-05-03T08:00:00Z",
       "description": "Legendary Jedi Master. ",
       "id": "Backpack_WidePlane",
@@ -147359,6 +147392,7 @@
         "text": "Part of the DUNE set.",
         "value": "DUNE"
       },
+      "showcaseVideo": "g3KsaBgDKAA",
       "type": {
         "backendValue": "AthenaCharacter",
         "displayValue": "Outfit",
@@ -200721,6 +200755,7 @@
         "text": "Part of the DUNE set.",
         "value": "DUNE"
       },
+      "showcaseVideo": "-uMDknONyNc",
       "type": {
         "backendValue": "AthenaCharacter",
         "displayValue": "Outfit",
@@ -317857,6 +317892,68 @@
       ]
     },
     {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "Victory is his.",
+      "dynamicPakId": "1019",
+      "id": "Companion_JewelTest",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Stewie Griffin",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "CosmeticCompanion",
+        "displayValue": "Sidekick",
+        "value": "sidekick"
+      },
+      "variants": [
+        {
+          "channel": "Emote",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/variants/emote/companionemote0.png",
+              "name": "Mom?",
+              "tag": "CompanionEmote0"
+            }
+          ],
+          "type": "Sidekick Emote"
+        },
+        {
+          "channel": "Outfit",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/variants/outfit/stage1.png",
+              "name": "Stewie Griffin",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_jeweltest/variants/outfit/stage2.png",
+              "name": "Duck Stewie",
+              "tag": "Stage2"
+            }
+          ],
+          "type": "Style"
+        }
+      ]
+    },
+    {
       "added": "2026-10-15T11:24:13Z",
       "description": "Pumpkinheaded purr-fection.",
       "id": "Companion_KnaveGourd",
@@ -320391,6 +320488,73 @@
             }
           ],
           "type": "collar"
+        }
+      ]
+    },
+    {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "The Griffin family's loyal dog.",
+      "dynamicPakId": "1019",
+      "id": "Companion_StoryStern",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Brian Griffin",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "CosmeticCompanion",
+        "displayValue": "Sidekick",
+        "value": "sidekick"
+      },
+      "variants": [
+        {
+          "channel": "Emote",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/variants/emote/companionemote0.png",
+              "name": "Axe to Grind",
+              "tag": "CompanionEmote0"
+            }
+          ],
+          "type": "Sidekick Emote"
+        },
+        {
+          "channel": "Outfit",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/variants/outfit/stage1.png",
+              "name": "Brian Griffin",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/variants/outfit/stage2.png",
+              "name": "Banana Brian",
+              "tag": "Stage2"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_storystern/variants/outfit/stage3.png",
+              "name": "Reindeer Brian",
+              "tag": "Stage3"
+            }
+          ],
+          "type": "Style"
         }
       ]
     },
@@ -336789,6 +336953,7 @@
         "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
         "value": "Icon Series"
       },
+      "showcaseVideo": "RVo_8yfY5vk",
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -351386,6 +351551,7 @@
         "text": "Part of the DUNE set.",
         "value": "DUNE"
       },
+      "showcaseVideo": "MKn3WgWMnx4",
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -418441,6 +418607,37 @@
       }
     },
     {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1019",
+      "id": "Emoticon_JewelTest",
+      "images": {
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_jeweltest/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "What the Deuce?",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
       "added": "2025-08-07T09:33:19Z",
       "description": "Express yourself on the battlefield.",
       "id": "Emoticon_KartRocket",
@@ -422545,6 +422742,37 @@
         "backendValue": "RopeSlide",
         "text": "Part of the Rowdy Reputation set.",
         "value": "Rowdy Reputation"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1019",
+      "id": "Emoticon_StoryStern",
+      "images": {
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_storystern/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Bothered Brian",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
       },
       "type": {
         "backendValue": "AthenaEmoji",
@@ -596387,6 +596615,39 @@
         "backendValue": "FrailShark",
         "text": "Part of the One Piece set.",
         "value": "One Piece"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
+      "added": "2026-12-19T14:00:29Z",
+      "description": "Pleasantly weighted.",
+      "dynamicPakId": "1019",
+      "id": "Pickaxe_WhistleSlogan",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_whistleslogan/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_whistleslogan/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_whistleslogan/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Quagmire's Fuzzy Dice",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "ShoutCause",
+        "text": "Part of the Family Guy set.",
+        "value": "Family Guy"
       },
       "type": {
         "backendValue": "AthenaPickaxe",
