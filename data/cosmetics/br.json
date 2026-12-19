@@ -5491,6 +5491,96 @@
       ]
     },
     {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "A Seafue classic.",
+      "dynamicPakId": "1025",
+      "id": "Backpack_BreachCastleAct",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleact/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleact/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleact/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Seafue Skimboard",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "A sign of greatness.",
+      "dynamicPakId": "1025",
+      "id": "Backpack_BreachCastleAward",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleaward/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleaward/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_breachcastleaward/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Neon Tfue",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
       "added": "2024-12-18T12:19:13Z",
       "description": "A stealth operative's seasonal slingpack.",
       "id": "Backpack_BrightBuckles",
@@ -123735,6 +123825,132 @@
             }
           ],
           "type": "superlevel"
+        }
+      ]
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Chillllll at the beach.",
+      "dynamicPakId": "1025",
+      "id": "Character_BreachCastleAct",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleact/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleact/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleact/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Seafue",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      },
+      "variants": [
+        {
+          "channel": "Material",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleact/variants/material/mat1.png",
+              "name": "on",
+              "tag": "Mat1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleact/variants/material/mat2.png",
+              "name": "off",
+              "tag": "Mat2"
+            }
+          ],
+          "type": "reactivity"
+        }
+      ]
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Awesome by default.",
+      "dynamicPakId": "1025",
+      "id": "Character_BreachCastleAward",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleaward/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleaward/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleaward/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Tfue",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      },
+      "variants": [
+        {
+          "channel": "Material",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleaward/variants/material/mat1.png",
+              "name": "Tfue",
+              "tag": "Mat1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/character_breachcastleaward/variants/material/mat2.png",
+              "name": "Dark Mode",
+              "tag": "Mat2"
+            }
+          ],
+          "type": "style"
         }
       ]
     },
@@ -334544,6 +334760,50 @@
       }
     },
     {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Your work here is done.",
+      "dynamicPakId": "1025",
+      "id": "EID_BreachCastle",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_breachcastle/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_breachcastle/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "The Win-dow",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
       "added": "2019-11-20T12:49:45Z",
       "description": "Switch it up.",
       "id": "EID_Breakboy",
@@ -416344,6 +416604,49 @@
         "backendValue": "EFortRarity::Uncommon",
         "displayValue": "Uncommon",
         "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1025",
+      "id": "Emoticon_BreachCastle",
+      "images": {
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_breachcastle/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Winkfue",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
       },
       "type": {
         "backendValue": "AthenaEmoji",
@@ -507419,6 +507722,96 @@
           "type": "Style"
         }
       ]
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Cut through the sea...fue.",
+      "dynamicPakId": "1025",
+      "id": "Pickaxe_BreachCastleAct",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleact/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleact/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleact/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Seafue Slicer",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "You're in the crosshair now.",
+      "dynamicPakId": "1025",
+      "id": "Pickaxe_BreachCastleAward",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleaward/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleaward/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_breachcastleaward/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "The Crosshair",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
     },
     {
       "added": "2024-01-23T13:34:48Z",
@@ -629629,6 +630022,53 @@
         "backendValue": "EFortRarity::Epic",
         "displayValue": "Epic",
         "value": "epic"
+      },
+      "type": {
+        "backendValue": "AthenaSpray",
+        "displayValue": "Spray",
+        "value": "spray"
+      }
+    },
+    {
+      "added": "2026-12-19T17:01:13Z",
+      "description": "Leave your mark.",
+      "dynamicPakId": "1025",
+      "id": "Spray_BreachCastle",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/spray_breachcastle/icon.png",
+        "other": {
+          "decal": "https://fortnite-api.com/images/cosmetics/br/spray_breachcastle/decal.png"
+        },
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_breachcastle/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Caught By Tfue",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Icon Series",
+        "value": "icon"
+      },
+      "series": {
+        "backendValue": "CreatorCollabSeries",
+        "colors": [
+          "5cf2f3ff",
+          "2bc9caff",
+          "004c71ff",
+          "025253ff",
+          "000f2bff"
+        ],
+        "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+        "value": "Icon Series"
+      },
+      "set": {
+        "backendValue": "DustLIberty",
+        "text": "Part of the Tfue set.",
+        "value": "Tfue"
       },
       "type": {
         "backendValue": "AthenaSpray",

@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-19
+- **19:39** BR Cosmetics, News, AES Keys - +11 new (Seafue Skimboard, Neon Tfue, Seafue, Tfue, The Win-dow, +6 more) - -2 removed
 - **15:59** BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +6 new (Principessa Plushie, Stewie Griffin, Brian Griffin, What the Deuce?, Bothered Brian, +1 more)
 - **11:25** Item Shop
 - **05:34** News - +1 new (Drake Outfits) - -1 removed
