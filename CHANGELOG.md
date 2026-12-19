@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-19
+- **00:03** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +46 new (Spend Dat, Thumper, Opaline Scabbard, Brix Barton, Snowy Song, +41 more) - -50 removed
+
 ## 2026-12-18
 - **20:42** BR Cosmetics, AES Keys, Epic Content Pages - +7 new (Chip Griffin, Classic Peter Griffin, Glenn Quagmire, Hurt Knee, Giggity-Giggity-Goo!, +2 more)
 - **16:25** BR Cosmetics, Item Shop, News - +1 new (Double XP and Infinite Hours) - -1 removed
