@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-19
+- **11:25** Item Shop
 - **05:34** News - +1 new (Drake Outfits) - -1 removed
 - **00:03** BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +46 new (Spend Dat, Thumper, Opaline Scabbard, Brix Barton, Snowy Song, +41 more) - -50 removed
 
