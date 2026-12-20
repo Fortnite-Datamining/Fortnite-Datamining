@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-20
+- **01:38** Item Shop, News - +41 new (Twinkle Team Bundle, Core Knight Talus, Belles of Winter Bundle, Cozy Jonesy, Fishy & Festive, +36 more) - -53 removed
+
 ## 2026-12-19
 - **22:44** Item Shop, News, Epic Content Pages - +1 new (Drake Outfits) - -1 removed
 - **19:39** BR Cosmetics, News, AES Keys - +11 new (Seafue Skimboard, Neon Tfue, Seafue, Tfue, The Win-dow, +6 more) - -2 removed
