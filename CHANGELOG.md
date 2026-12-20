@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-20
+- **18:41** Item Shop, Epic Content Pages
 - **14:01** BR Cosmetics, Item Shop
 - **07:31** News - +1 new (Drake Outfits) - -1 removed
 - **01:38** Item Shop, News - +41 new (Twinkle Team Bundle, Core Knight Talus, Belles of Winter Bundle, Cozy Jonesy, Fishy & Festive, +36 more) - -53 removed
