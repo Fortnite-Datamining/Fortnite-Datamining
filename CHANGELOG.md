@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-21
+- **01:25** BR Cosmetics, Item Shop, AES Keys - +56 new (KGB, Snowcapped, Reina, Yuletide Ranger, KGB, +51 more) - -50 removed
+
 ## 2026-12-20
 - **18:41** Item Shop, Epic Content Pages
 - **14:01** BR Cosmetics, Item Shop
