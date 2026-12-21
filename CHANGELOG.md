@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-21
+- **23:46** BR Cosmetics, Cars, Instruments, LEGO Kits, Item Shop, AES Keys, Epic Content Pages - +4 new (Snowflake, Holiday Kim K, Selfie Control, Kim’s Cozy Tote)
 - **17:30** BR Cosmetics, Item Shop, News - +2 new (Open Four Presents for Snaffle, More Sprite Dust and XP) - -2 removed
 - **01:25** BR Cosmetics, Item Shop, AES Keys - +56 new (KGB, Snowcapped, Reina, Yuletide Ranger, KGB, +51 more) - -50 removed
 
