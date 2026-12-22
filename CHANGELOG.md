@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-22
+- **12:53** BR Cosmetics
 - **05:19** Item Shop - +50 new (The Sleigh Team Bundle, Aniyah, Thunder Crash, Yule Trooper Bundle, Pummel Moose, +45 more) - -40 removed
 
 ## 2026-12-21
