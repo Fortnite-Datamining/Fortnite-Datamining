@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-22
+- **05:19** Item Shop - +50 new (The Sleigh Team Bundle, Aniyah, Thunder Crash, Yule Trooper Bundle, Pummel Moose, +45 more) - -40 removed
+
 ## 2026-12-21
 - **23:46** BR Cosmetics, Cars, Instruments, LEGO Kits, Item Shop, AES Keys, Epic Content Pages - +4 new (Snowflake, Holiday Kim K, Selfie Control, Kim’s Cozy Tote)
 - **17:30** BR Cosmetics, Item Shop, News - +2 new (Open Four Presents for Snaffle, More Sprite Dust and XP) - -2 removed
