@@ -12330,6 +12330,52 @@
       }
     },
     {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Co-founder of Smiling Friends Inc.",
+      "dynamicPakId": "1049",
+      "id": "Backpack_CrayonGush",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_crayongush/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_crayongush/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_crayongush/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Glep",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      },
+      "variants": [
+        {
+          "channel": "Parts",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/backpack_crayongush/variants/parts/stage1.png",
+              "name": "On",
+              "tag": "Stage1"
+            }
+          ],
+          "type": "Reactivity"
+        }
+      ]
+    },
+    {
       "added": "2026-07-16T08:32:04Z",
       "description": "Goes anywhere you do.",
       "id": "Backpack_CreamDecoy",
@@ -50005,6 +50051,39 @@
         "value": "Wayward Witch"
       },
       "showcaseVideo": "j2NZKqHDG0w",
+      "type": {
+        "backendValue": "AthenaBackpack",
+        "displayValue": "Back Bling",
+        "value": "backpack"
+      }
+    },
+    {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Bring happiness on the go.",
+      "dynamicPakId": "1049",
+      "id": "Backpack_RepsSlate",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_repsslate/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_repsslate/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_repsslate/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Smiling Friend",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
       "type": {
         "backendValue": "AthenaBackpack",
         "displayValue": "Back Bling",
@@ -132364,6 +132443,44 @@
       }
     },
     {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "I JUST WANTED MY CHEEEEEEEEESE!",
+      "dynamicPakId": "1049",
+      "id": "Character_CrayonGush",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_crayongush/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_crayongush/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_crayongush/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.Special.BodySwap.Full",
+        "Cosmetics.MetaTags.Special.BodySwap.Medium",
+        "Cosmetics.MetaTags.Special.ReplaceFace"
+      ],
+      "name": "Allan Red",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
       "added": "2026-07-16T08:32:04Z",
       "description": "Command the board.",
       "id": "Character_CreamDecoy",
@@ -187825,6 +187942,42 @@
         "value": "Wayward Witch"
       },
       "showcaseVideo": "Vl7zuK1m3xA",
+      "type": {
+        "backendValue": "AthenaCharacter",
+        "displayValue": "Outfit",
+        "value": "outfit"
+      }
+    },
+    {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Why don't we just cut our losses and get out of here?",
+      "dynamicPakId": "1049",
+      "id": "Character_RepsSlate",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/character_repsslate/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/character_repsslate/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_repsslate/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "metaTags": [
+        "Cosmetics.MetaTags.Special.XLarge"
+      ],
+      "name": "Charlie Dompler",
+      "rarity": {
+        "backendValue": "EFortRarity::Epic",
+        "displayValue": "Epic",
+        "value": "epic"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
       "type": {
         "backendValue": "AthenaCharacter",
         "displayValue": "Outfit",
@@ -317755,6 +317908,68 @@
       ]
     },
     {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Let's go out there and make people SMILE!",
+      "dynamicPakId": "1049",
+      "id": "Companion_GeckoWheat",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Pim",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
+      "type": {
+        "backendValue": "CosmeticCompanion",
+        "displayValue": "Sidekick",
+        "value": "sidekick"
+      },
+      "variants": [
+        {
+          "channel": "Emote",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/variants/emote/companionemote0.png",
+              "name": "Stay Positive",
+              "tag": "CompanionEmote0"
+            }
+          ],
+          "type": "Sidekick Emote"
+        },
+        {
+          "channel": "Outfit",
+          "options": [
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/variants/outfit/stage1.png",
+              "name": "Pim",
+              "tag": "Stage1"
+            },
+            {
+              "image": "https://fortnite-api.com/images/cosmetics/br/companion_geckowheat/variants/outfit/stage2.png",
+              "name": "Cowboy (Hat)",
+              "tag": "Stage2"
+            }
+          ],
+          "type": "Style"
+        }
+      ]
+    },
+    {
       "added": "2026-07-16T08:32:04Z",
       "description": "A gentle giant.",
       "id": "Companion_GeneralHound",
@@ -341238,6 +341453,38 @@
         "value": "Perilous Puppet"
       },
       "showcaseVideo": "jEiwQ1DGAaY",
+      "type": {
+        "backendValue": "AthenaDance",
+        "displayValue": "Emote",
+        "value": "emote"
+      }
+    },
+    {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Like a boss.",
+      "dynamicPakId": "1049",
+      "id": "EID_CrayonGush",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/eid_crayongush/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_crayongush/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Mr. Boss Dance",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
       "type": {
         "backendValue": "AthenaDance",
         "displayValue": "Emote",
@@ -418476,6 +418723,38 @@
         ],
         "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
         "value": "Icon Series"
+      },
+      "type": {
+        "backendValue": "AthenaEmoji",
+        "displayValue": "Emoticon",
+        "value": "emoji"
+      }
+    },
+    {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Express yourself on the battlefield.",
+      "dynamicPakId": "1049",
+      "id": "Emoticon_GeckoWheat",
+      "images": {
+        "icon": "https://fortnite-api.com/images/cosmetics/br/emoticon_geckowheat/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_geckowheat/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Worried Pim",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
       },
       "type": {
         "backendValue": "AthenaEmoji",
@@ -513464,6 +513743,39 @@
       }
     },
     {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "Always good for tinkering with electronics.",
+      "dynamicPakId": "1049",
+      "id": "Pickaxe_CrayonGush",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crayongush/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crayongush/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_crayongush/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Clippy Smasher",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
       "added": "2026-07-16T08:32:04Z",
       "description": "Mic checkmate.",
       "id": "Pickaxe_CreamDecoy_Mic",
@@ -580327,6 +580639,39 @@
         "value": "Wayward Witch"
       },
       "showcaseVideo": "svUYa9V_4oQ",
+      "type": {
+        "backendValue": "AthenaPickaxe",
+        "displayValue": "Pickaxe",
+        "value": "pickaxe"
+      }
+    },
+    {
+      "added": "2026-12-22T17:00:38Z",
+      "description": "The sword of Charlie the Hero.",
+      "dynamicPakId": "1049",
+      "id": "Pickaxe_RepsSlate",
+      "images": {
+        "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_repsslate/featured.png",
+        "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_repsslate/icon.png",
+        "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_repsslate/smallicon.png"
+      },
+      "introduction": {
+        "backendValue": 44,
+        "chapter": "8",
+        "season": "1",
+        "text": "Introduced in Chapter 8, Season 1."
+      },
+      "name": "Hero's Sword",
+      "rarity": {
+        "backendValue": "EFortRarity::Rare",
+        "displayValue": "Rare",
+        "value": "rare"
+      },
+      "set": {
+        "backendValue": "LostEagle",
+        "text": "Part of the Smiling Friends set.",
+        "value": "Smiling Friends"
+      },
       "type": {
         "backendValue": "AthenaPickaxe",
         "displayValue": "Pickaxe",
