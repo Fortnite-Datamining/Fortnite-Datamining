@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-23
+- **14:10** BR Cosmetics, Cars, LEGO Cosmetics, Jam Tracks, Item Shop, AES Keys - +34 new (Gifted Game Console, Cyborg's Stocking, Snuggly Silkie, Murder Drone Wings, Solver Wings, +29 more)
 - **00:07** Item Shop - +55 new (Omission, Nike Dunk Hi 'Pink Prime', Hippo Stompers, Kim's Kit, Air Jordan 4 OG 'White Cement', +50 more) - -43 removed
 
 ## 2026-12-22
