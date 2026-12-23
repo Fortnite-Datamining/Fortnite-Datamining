@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-23
+- **00:07** Item Shop - +55 new (Omission, Nike Dunk Hi 'Pink Prime', Hippo Stompers, Kim's Kit, Air Jordan 4 OG 'White Cement', +50 more) - -43 removed
+
 ## 2026-12-22
 - **19:47** BR Cosmetics, Cars, Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +23 new (Glep, Smiling Friend, Allan Red, Charlie Dompler, Pim, +18 more) - -1 removed
 - **12:53** BR Cosmetics
