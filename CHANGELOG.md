@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-24
+- **00:37** BR Cosmetics, Item Shop - +49 new (Scrimmage Scrapper, Reaver's Revenge, AJ1 Mid 'Holidays', Tinseltoes, Punt Paragon, +44 more) - -32 removed
+
 ## 2026-12-23
 - **20:03** Item Shop, Epic Content Pages
 - **14:10** BR Cosmetics, Cars, LEGO Cosmetics, Jam Tracks, Item Shop, AES Keys - +34 new (Gifted Game Console, Cyborg's Stocking, Snuggly Silkie, Murder Drone Wings, Solver Wings, +29 more)
