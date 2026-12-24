@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-24
+- **14:44** News - +1 new (Find Frozen Sprite Variants) - -1 removed
 - **06:59** Item Shop
 - **00:37** BR Cosmetics, Item Shop - +49 new (Scrimmage Scrapper, Reaver's Revenge, AJ1 Mid 'Holidays', Tinseltoes, Punt Paragon, +44 more) - -32 removed
 
