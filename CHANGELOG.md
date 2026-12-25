@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-25
+- **00:31** BR Cosmetics, Cars, Item Shop, AES Keys, Epic Content Pages - +69 new (BAD, Ferrari FXX-K EVO, Heated, Crystalized, Jeweled, +64 more) - -49 removed
+
 ## 2026-12-24
 - **20:26** News, Epic Content Pages
 - **14:44** News - +1 new (Find Frozen Sprite Variants) - -1 removed
