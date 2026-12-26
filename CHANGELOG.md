@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-26
+- **00:24** Item Shop, Epic Content Pages - +54 new (Hulk, Fox Clan Protector, Special Delivery Bundle, Crafted Cardboard, Scope Satchel, +49 more) - -28 removed
+
 ## 2026-12-25
 - **20:27** BR Cosmetics, Item Shop, Epic Content Pages
 - **14:59** News - +1 new (Double XP and Infinite Hours) - -1 removed
