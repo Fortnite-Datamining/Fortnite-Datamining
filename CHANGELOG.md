@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-26
+- **18:37** BR Cosmetics, LEGO Cosmetics, Item Shop, News, AES Keys - +26 new (Evenstar, Aragorn's Cloak, Gandalf's Fireworks, Gandalf's Cloak, Eye of Sauron, +21 more) - -1 removed
 - **00:24** Item Shop, Epic Content Pages - +54 new (Hulk, Fox Clan Protector, Special Delivery Bundle, Crafted Cardboard, Scope Satchel, +49 more) - -28 removed
 
 ## 2026-12-25
