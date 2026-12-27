@@ -24,7 +24,7 @@ Current build: `++Fortnite+Release-44.10-CL-61568780`
 
 | Category | Items |
 |----------|-------|
-| BR Cosmetics | 17,264 |
+| BR Cosmetics | 17,265 |
 | Cars | 1,973 |
 | Instruments | 328 |
 | LEGO Cosmetics | 2,577 |

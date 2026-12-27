@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-27
+- **02:12** BR Cosmetics, Item Shop, News, AES Keys - +67 new (PASSENGER, Meow-Soles, MSCHF Big Red Boot 'Black', Lead Swinger, Flimsie Flail, +62 more) - -64 removed
+
 ## 2026-12-26
 - **22:36** Item Shop, News, Epic Content Pages
 - **18:37** BR Cosmetics, LEGO Cosmetics, Item Shop, News, AES Keys - +26 new (Evenstar, Aragorn's Cloak, Gandalf's Fireworks, Gandalf's Cloak, Eye of Sauron, +21 more) - -1 removed
