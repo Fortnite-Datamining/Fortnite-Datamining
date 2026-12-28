@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-28
+- **18:28** BR Cosmetics, Item Shop, News - +1 new (More Sprite Dust and XP) - -1 removed
 - **00:32** Item Shop - +51 new (Corrupted Voyager, Winter Wonder Skye, Xenopod, Sakura & Blanka Gear Bundle, Guile's Knuckle Buster, +46 more) - -48 removed
 
 ## 2026-12-27
