@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-28
+- **00:32** Item Shop - +51 new (Corrupted Voyager, Winter Wonder Skye, Xenopod, Sakura & Blanka Gear Bundle, Guile's Knuckle Buster, +46 more) - -48 removed
+
 ## 2026-12-27
 - **20:52** Item Shop, Epic Content Pages
 - **16:27** BR Cosmetics, Item Shop
