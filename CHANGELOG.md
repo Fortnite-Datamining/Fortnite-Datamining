@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-30
+- **03:25** Item Shop - +43 new (Bao Basket, Slurpy Slush'em, Kernel Poppy, Catwoman Zero, Batman Beyond, +38 more) - -41 removed
+
 ## 2026-12-29
 - **23:00** Item Shop, Epic Content Pages
 - **17:40** Jam Tracks, Item Shop, News - +5 new (Rock N Roll All Nite, hate that i made you love me, What I've Done, Burning Heart, Stand with Doctor Doom or the Avengers) - -1 removed
