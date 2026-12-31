@@ -3,6 +3,7 @@
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
 ## 2026-12-31
+- **21:41** BR Cosmetics, Item Shop
 - **15:34** BR Cosmetics, Item Shop, News - +1 new (Doctor Doom Outfit) - -1 removed
 - **00:16** Item Shop, Epic Content Pages - +70 new (Llama Bell, Stitchy Steppers, Masquerade Nisha, Toy Story Alien Bundle, Gala Glimmer, +65 more) - -33 removed
 
