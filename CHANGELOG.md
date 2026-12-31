@@ -2,6 +2,9 @@
 
 Auto-generated from each fetch run. Most recent first. Older months are archived under [changelog/](changelog/).
 
+## 2026-12-31
+- **00:16** Item Shop, Epic Content Pages - +70 new (Llama Bell, Stitchy Steppers, Masquerade Nisha, Toy Story Alien Bundle, Gala Glimmer, +65 more) - -33 removed
+
 ## 2026-12-30
 - **03:25** Item Shop - +43 new (Bao Basket, Slurpy Slush'em, Kernel Poppy, Catwoman Zero, Batman Beyond, +38 more) - -41 removed
 
