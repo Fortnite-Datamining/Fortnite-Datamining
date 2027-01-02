@@ -1910,6 +1910,27 @@
       "vehicleId": "VCID_Body_SUV_MoonFlax"
     },
     {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "Shelby comin' round the mountain.",
+      "id": "CarBody_MSG",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carbody_msg/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carbody_msg/small.png"
+      },
+      "name": "Ford Mustang Shelby GT350R RLE",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Body",
+        "displayValue": "Body",
+        "value": "body"
+      },
+      "vehicleId": "VCID_Body_MSG"
+    },
+    {
       "added": "2025-03-13T14:24:30Z",
       "description": "Take it on an adventure.",
       "id": "CarBody_Mudpie",
@@ -14777,6 +14798,90 @@
         "value": "skin"
       },
       "vehicleId": "VCID_CarSkin_MoonFlaxSUVWings"
+    },
+    {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "Ford Mustang Shelby GT350R RLE custom decal.",
+      "id": "Carskin_MSGA",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_msga/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_msga/small.png"
+      },
+      "name": "98",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Carskin_MSGA"
+    },
+    {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "Ford Mustang Shelby GT350R RLE custom decal.",
+      "id": "CarSkin_MSGLivery01",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_msglivery01/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_msglivery01/small.png"
+      },
+      "name": "Resistor",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_MSGLivery01"
+    },
+    {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "Ford Mustang Shelby GT350R RLE custom decal.",
+      "id": "CarSkin_MSGLivery02",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_msglivery02/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_msglivery02/small.png"
+      },
+      "name": "Apex Rider",
+      "rarity": {
+        "backendValue": "EFortRarity::Common",
+        "displayValue": "Common",
+        "value": "common"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Skin_MSGLivery02"
+    },
+    {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "Ford Mustang Shelby GT350R RLE custom decal.",
+      "id": "Carskin_MSGRL",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/carskin_msgrl/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/carskin_msgrl/small.png"
+      },
+      "name": "Ford Performance",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Skin",
+        "displayValue": "Skin",
+        "value": "skin"
+      },
+      "vehicleId": "VCID_Carskin_MSGRL"
     },
     {
       "added": "2025-03-13T14:24:30Z",
@@ -40605,6 +40710,27 @@
         "value": "wheel"
       },
       "vehicleId": "VCID_Wheel_Mooncake2"
+    },
+    {
+      "added": "2027-01-02T00:00:00Z",
+      "description": "More like Shel-BEAST.",
+      "id": "Wheel_MSG",
+      "images": {
+        "large": "https://fortnite-api.com/images/cosmetics/cars/wheel_msg/large.png",
+        "small": "https://fortnite-api.com/images/cosmetics/cars/wheel_msg/small.png"
+      },
+      "name": "Ford Mustang Shelby GT350R RLE",
+      "rarity": {
+        "backendValue": "EFortRarity::Uncommon",
+        "displayValue": "Uncommon",
+        "value": "uncommon"
+      },
+      "type": {
+        "backendValue": "VehicleCosmetics_Wheel",
+        "displayValue": "Wheel",
+        "value": "wheel"
+      },
+      "vehicleId": "VCID_Wheel_MSG"
     },
     {
       "added": "2025-03-13T14:24:30Z",
